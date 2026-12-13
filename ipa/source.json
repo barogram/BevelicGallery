@@ -229,30 +229,30 @@
       },
       "versions": [
         {
-          "version": "1.8.2",
+          "version": "1.9.2",
           "buildVersion": "1",
-          "date": "2026-12-10",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.2/dsh-go-1.8.2-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need ",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
-          "size": 139341970,
+          "date": "2026-12-13",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.2/dsh-go-1.9.2-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "size": 159356049,
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.8.1",
+          "version": "1.9.1",
           "buildVersion": "1",
-          "date": "2026-12-10",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk)。**\n\n`update.json`、`SHA256SUMS` 和增量包 `*.dshdelta` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.1/dsh-go-1.8.1-arm64.apk).**\n\n`update.json`, `SHA256SUMS` and the `*.dshdelta` patches support automatic updates and verification. You do not need ",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
-          "size": 138661208,
+          "date": "2026-12-13",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.1-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.1/dsh-go-1.9.1-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
+          "size": 163956642,
           "minOSVersion": "15.0"
         },
         {
-          "version": "1.8.0",
+          "version": "1.9.0",
           "buildVersion": "1",
-          "date": "2026-12-09",
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.8.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.8.0/dsh-go-1.8.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.0/dsh-go-1.8.0-ios-unsigned.ipa",
-          "size": 138657614,
+          "date": "2026-12-13",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-1.9.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v1.9.0/dsh-go-1.9.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
+          "size": 163855681,
           "minOSVersion": "15.0"
         }
       ]

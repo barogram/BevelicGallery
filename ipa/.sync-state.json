@@ -194,9 +194,9 @@
     "config": "338bab6465e279ab044bfa3f47725595be82b2b10434266e1763ab9dd73a7f1f",
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "assets": {
-      "[861570761,\"2026-12-10T17:58:25Z\",139341970,\"sha256:a82d10520cd83e15ca4a39ccd03a60356f8d505b8aa18857cc2875438c166b29\"]": {
+      "[876293002,\"2026-12-13T20:35:28Z\",159356049,\"sha256:e253d886d434ee44ccd288c8f97310798317bb7328ee53b8ba794dc61b56eea9\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-        "version": "1.8.2",
+        "version": "1.9.2",
         "buildVersion": "1",
         "name": "DSH Go",
         "minOSVersion": "15.0",
@@ -221,9 +221,9 @@
         "entitlements": [],
         "needsEntitlementsOverride": false
       },
-      "[858220675,\"2026-12-10T02:04:07Z\",138661208,\"sha256:40c107dabd3e1a2fd61219cd9af42ee179727ffacace5a4f5f36e226cf2b22c9\"]": {
+      "[875751279,\"2026-12-13T18:05:06Z\",163956642,\"sha256:da9e55068a2682c7e4fa61caa8b31a3c607b6eb30893d21cbdf063285be0e74a\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-        "version": "1.8.1",
+        "version": "1.9.1",
         "buildVersion": "1",
         "name": "DSH Go",
         "minOSVersion": "15.0",
@@ -248,9 +248,9 @@
         "entitlements": [],
         "needsEntitlementsOverride": false
       },
-      "[856507591,\"2026-12-09T17:45:25Z\",138657614,\"sha256:f85dddd49977d642d0c3a8a117cddcccd02a57b082f0726e238ab8afc4adbf44\"]": {
+      "[874654324,\"2026-12-13T13:06:38Z\",163855681,\"sha256:b30568cc218702159a5c66a551c09bf8b6559f589bc9086e35c5cae3aefab2c8\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-        "version": "1.8.0",
+        "version": "1.9.0",
         "buildVersion": "1",
         "name": "DSH Go",
         "minOSVersion": "15.0",
