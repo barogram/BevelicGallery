@@ -43,6 +43,14 @@
       },
       "versions": [
         {
+          "version": "21.49.5",
+          "date": "2026-12-16",
+          "localizedDescription": "Current YouTube IPA: \"21.49.5\"\nCurrent uYou Version: \"3.0.6 (Unofficial)\"\n\nRELEASE 21.49.5 - 3.0.6: (2026-12-16)\n\n• Updated to YouTube 21.49.5 and uYou 3.0.6 (Unofficial).\n• Added original-audio selection, Floaty Pivot Bar, filters for Shorts shelves and upcoming streams, a Messages-button toggle, History upload dates, and optional thumbnail still frames.\n• Redesigned settings; improved Notifications-tab compatibility, setting persistence, Shorts filtering, SponsorBlock controls, comment themes,",
+          "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21495-306.ipa",
+          "size": 169707818,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "21.38.2",
           "date": "2026-12-07",
           "localizedDescription": "Current YouTube IPA: \"21.38.2\"\nCurrent uYou Version: \"3.0.5 (Unofficial)\"\n\nRELEASE 21.38.2 - 3.0.5: (2026-12-07)\n\n• Updated for YouTube 21.38.2\n• Fixed YouTube-X by contributor Egaliterrier\n• Fixed Hide Fullscreen Button & YTVideoOverlay by contributor synistr\n• tiny Bug fixes and tiny stability improvements",
@@ -56,14 +64,6 @@
           "localizedDescription": "Current YouTube IPA: \"21.20.4\"\nCurrent uYou Version: \"3.0.5 (Unofficial)\"\n\nRELEASE 21.20.4 - 3.0.5: (2026-10-09)\n\n• Updated for YouTube 21.20.4\n• Reworked uYou downloads (now finish reliably)\n• Added uYouEnhanced Debug Logs\n• Restored BigYTMiniPlayer\n• Fixed 25 reported issues\n• Bug fixes and stability improvements",
           "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21204-305.ipa",
           "size": 154391978,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "21.14.4",
-          "date": "2026-08-22",
-          "localizedDescription": "Current YouTube IPA: \"21.14.4\"\nCurrent uYou Version: \"3.0.5 (Unofficial)\"\n\nRELEASE 21.14.4 - 3.0.5: (2026-08-22)\n\n• Updated for YouTube 21.14.4\n• uYou Download enhancements\n• Bug fixes and stability improvements",
-          "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21144-305.ipa",
-          "size": 135840058,
           "minOSVersion": "16.0"
         }
       ]
