@@ -43,7 +43,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%
 | PiliNara | 2.2.1 | iPhone / iPad | 2026-12-09 | [GitHub Releases](https://github.com/Starfallan/PiliNara/releases) |
 | Nuvio | 1.0.1 | iPhone / iPad | 2026-11-21 | [GitHub Releases](https://github.com/NuvioMedia/NuvioMobile/releases) |
 | GitVault | 3.7.1 | iPhone / iPad | 2026-11-28 | [GitHub Releases](https://github.com/yfgqh/gitvault/releases) |
-| DSH Go | 2.0.0 | iPhone / iPad | 2026-12-15 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| DSH Go | 2.1.0 | iPhone / iPad | 2026-12-17 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
 
 <!-- APPS_TABLE_END -->
 
