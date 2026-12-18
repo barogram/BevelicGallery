@@ -194,6 +194,33 @@
     "config": "338bab6465e279ab044bfa3f47725595be82b2b10434266e1763ab9dd73a7f1f",
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "assets": {
+      "[901780494,\"2026-12-18T15:43:26Z\",170492291,\"sha256:87e38759db0d1f38b4569ff0f4f95be75d945ef2d9c18bce0bea8a5076e2c309\"]": {
+        "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+        "version": "2.1.1",
+        "buildVersion": "1",
+        "name": "DSH Go",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+          "NSMicrophoneUsageDescription": "Used for voice input.",
+          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[894648377,\"2026-12-17T07:46:01Z\",167368416,\"sha256:3e3bd4ddb491e3fb009066e2f8dcdbc87aab82919cbc42f8d7eabb672f0b7fd9\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
         "version": "2.1.0",
@@ -224,33 +251,6 @@
       "[886987169,\"2026-12-15T20:25:22Z\",166595323,\"sha256:5939a808315089fc1c048f65c41f3d489d5f262571b52844a7bcadb4e24ab0cd\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
         "version": "2.0.0",
-        "buildVersion": "1",
-        "name": "DSH Go",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
-          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
-          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
-          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
-          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
-          "NSMicrophoneUsageDescription": "Used for voice input.",
-          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
-          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
-          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
-          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
-        },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[876293002,\"2026-12-13T20:35:28Z\",159356049,\"sha256:e253d886d434ee44ccd288c8f97310798317bb7328ee53b8ba794dc61b56eea9\"]": {
-        "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-        "version": "1.9.2",
         "buildVersion": "1",
         "name": "DSH Go",
         "minOSVersion": "15.0",
