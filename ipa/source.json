@@ -321,6 +321,15 @@
       },
       "versions": [
         {
+          "version": "1.3.1",
+          "buildVersion": "8",
+          "date": "2026-12-19",
+          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.3.0...v1.3.1",
+          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.3.1/Roost-v1.3.1-unsigned.ipa",
+          "size": 24258598,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.3.0",
           "buildVersion": "7",
           "date": "2026-12-18",
@@ -336,15 +345,6 @@
           "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.2.1...v1.2.2",
           "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.2.2/Roost-v1.2.2-unsigned.ipa",
           "size": 23889835,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.2.1",
-          "buildVersion": "5",
-          "date": "2026-12-17",
-          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.2.0...v1.2.1",
-          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.2.1/Roost-v1.2.1-unsigned.ipa",
-          "size": 22975728,
           "minOSVersion": "26.0"
         }
       ],
