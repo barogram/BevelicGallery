@@ -1,6 +1,6 @@
 {
   "arichornlover/uyouenhanced:com.google.ios.youtube": {
-    "config": "6b5418ce59fa2fbb808437d23dd086a2122c5b189c47399a8d3c5137917545dd",
+    "config": "90126b82b1302b47c849d14ee3836df1b96b2eb90f4ec89d93ea61a8c552b666",
     "bundleIdentifier": "com.google.ios.youtube",
     "assets": {},
     "devices": [
@@ -9,7 +9,7 @@
     ]
   },
   "xitrix/itorrent": {
-    "config": "620267f2e170b18d7aa96533b038d2460f53bb709f20454913cc84c4d4ec5779",
+    "config": "8487b7b1c731b42ffa362a75bd5ef883e431c1b7d836b60fc0b7b400594d8f83",
     "bundleIdentifier": "com.xitrix.iTorrent2",
     "assets": {
       "[817536762,\"2026-12-01T13:25:01Z\",25073464,\"sha256:28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721\"]": {
@@ -74,7 +74,7 @@
     ]
   },
   "starfallan/pilinara": {
-    "config": "a0f878ad6d86bc26e0f6af6f06f233f708da2761c5f24eb1f85b5a465ec55b06",
+    "config": "8f179b16fa1ed771b205386a2373a8db04ae9c4ab28a10c1bd997809dbfdb71e",
     "bundleIdentifier": "com.example.pilinara",
     "assets": {
       "[853873721,\"2026-12-09T05:25:03Z\",26751816,\"sha256:1f237392d987d599e013705c26f1208c22ab2f9b9b9e76a9dceac76482ea91a1\"]": {
@@ -141,7 +141,7 @@
     ]
   },
   "nuviomedia/nuviomobile": {
-    "config": "7cad491f9c897b2e3f81656e8d6136c30a30a83646626cf4ad58fcffe5e7c091",
+    "config": "85bede90e9d2876d05add75508b637dd49596e837edc422d1f99638cbcb33222",
     "bundleIdentifier": "com.nuvio.media",
     "assets": {
       "[774025874,\"2026-11-21T01:34:36Z\",69936384,\"sha256:3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90\"]": {
@@ -167,7 +167,7 @@
     ]
   },
   "yfgqh/gitvault": {
-    "config": "c659a3af502900b355b1028a7731a69fc90a236a1e394ba8c182385723a1d1dc",
+    "config": "3093fabea99d21946edc9695d4727ee1c0fa674f2390c226176076014532a191",
     "bundleIdentifier": "com.yfgqh.gitvault",
     "assets": {
       "[804735720,\"2026-11-28T13:51:02Z\",2677959,\"sha256:74382f904a35723931f56b1ba5ae01401deac9f0ec8204d045f794bfc7cacbfb\"]": {
@@ -191,7 +191,7 @@
     ]
   },
   "ccch1mneyyy/dsh-go": {
-    "config": "338bab6465e279ab044bfa3f47725595be82b2b10434266e1763ab9dd73a7f1f",
+    "config": "a0bfa103733aa7e666b3fbf58823d558bd3fa552bc851bba9f5197fd149900cc",
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "assets": {
       "[903801456,\"2026-12-19T01:00:45Z\",170557456,\"sha256:5b70810149dc8a365d4d726d5b58673a1a9fece3b95ffd5ec0da4639a9cd0375\"]": {
@@ -273,6 +273,125 @@
           "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
         },
         "entitlements": [],
+        "needsEntitlementsOverride": false
+      }
+    },
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
+  "xanerix/guoapp": {
+    "config": "c08bdb7a486fc1c25e3c09350ba4ccc881c1850a527e56be33e2698d105b44b2",
+    "bundleIdentifier": "com.yingshib.xg",
+    "assets": {
+      "[820505545,\"2026-12-02T03:56:22Z\",49682434,\"sha256:01847b326afe3a51fc07436e7db231076c40de4f85cc594081e752a7e9ddf08b\"]": {
+        "bundleIdentifier": "com.yingshib.xg",
+        "version": "2.0.6",
+        "buildVersion": "118",
+        "name": "GuoApp",
+        "minOSVersion": "15.5",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {},
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
+      "[813897335,\"2026-11-30T18:26:16Z\",34755551,\"sha256:dcf5324eecc4563fa7f4db8bc5744b781698d63d78ccd97ab09d6b70b1222153\"]": {
+        "bundleIdentifier": "com.yingshib.xg",
+        "version": "2.0.5",
+        "buildVersion": "117",
+        "name": "GuoApp",
+        "minOSVersion": "15.1",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {},
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
+      "[798450761,\"2026-11-27T01:29:02Z\",34334761,\"sha256:7d540c92e8ae60998b88e127fc38eaead3fd1130892749d4e0a1f5edaa7140ef\"]": {
+        "bundleIdentifier": "com.yingshib.xg",
+        "version": "2.0.4",
+        "buildVersion": "116",
+        "name": "GuoApp",
+        "minOSVersion": "15.1",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {},
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      }
+    },
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
+  "yescomputer/roost": {
+    "config": "1c6a0763efe9a6cd3bf6ddd3ac778069cec703fb3eb56ca03b20df261db50309",
+    "bundleIdentifier": "yes.computer.roost",
+    "assets": {
+      "[901080200,\"2026-12-18T12:47:52Z\",24165341,\"sha256:5ef57143cda3a35d88d10c54c66faea11f50ca0f865501bc8f23640c82d09701\"]": {
+        "bundleIdentifier": "yes.computer.roost",
+        "version": "1.3.0",
+        "buildVersion": "7",
+        "name": "Roost",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Use Face ID to confirm exporting diagnostic reports.",
+          "NSPhotoLibraryAddUsageDescription": "Roost adds the photos and videos you choose to save. It never reads your library."
+        },
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "needsEntitlementsOverride": false
+      },
+      "[896149857,\"2026-12-17T14:14:50Z\",23889835,\"sha256:5551f8eb3232e951fb4a215cbf50a4ba2a4bfafbe769b40eb4249ebd1aab6651\"]": {
+        "bundleIdentifier": "yes.computer.roost",
+        "version": "1.2.2",
+        "buildVersion": "6",
+        "name": "Roost",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Use Face ID to confirm exporting diagnostic reports.",
+          "NSPhotoLibraryAddUsageDescription": "Roost adds the photos and videos you choose to save. It never reads your library."
+        },
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "needsEntitlementsOverride": false
+      },
+      "[893462117,\"2026-12-17T01:53:15Z\",22975728,\"sha256:e65c0e49bfaed9ff2f5f7464dac67579a92108b6d5fb98ad92be7af8b3d6c0b6\"]": {
+        "bundleIdentifier": "yes.computer.roost",
+        "version": "1.2.1",
+        "buildVersion": "5",
+        "name": "Roost",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Use Face ID to confirm exporting diagnostic reports.",
+          "NSPhotoLibraryAddUsageDescription": "Roost adds the photos and videos you choose to save. It never reads your library."
+        },
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
         "needsEntitlementsOverride": false
       }
     },

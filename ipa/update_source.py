@@ -244,6 +244,9 @@ def main():
                 updated += 1
                 print(f"已获取 {app['name']} {app['versions'][0]['version']}，共 {len(app['versions'])} 个版本。")
 
+            # LiveContainer 的列表只显示一行副标题，缺省时会显示开发者。
+            if description := config["overrides"].get("localizedDescription"):
+                app["subtitle"] = description
             bundle = app["bundleIdentifier"]
             if bundle in bundles:
                 raise ValueError(f"应用标识重复：{bundle}。请保留一个对应的仓库")

@@ -5,12 +5,14 @@
     "bundleIdentifier": "com.google.ios.youtube",
     "devices": ["iPhone", "iPad"],
     "overrides": {
+      "localizedDescription": "看 YouTube 视频，自动跳过赞助片段。",
       "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/uyouenhanced.png"
     }
   },
   {
     "repo": "XITRIX/iTorrent",
     "overrides": {
+      "localizedDescription": "用种子文件或磁力链接下载资源。",
       "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/itorrent.png"
     }
   },
@@ -18,6 +20,7 @@
     "repo": "Starfallan/PiliNara",
     "assetPattern": "PiliNara_ios_*.ipa",
     "overrides": {
+      "localizedDescription": "看哔哩哔哩视频，自定义弹幕样式。",
       "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/pilinara.png"
     }
   },
@@ -25,6 +28,7 @@
     "repo": "NuvioMedia/NuvioMobile",
     "channel": "latest",
     "overrides": {
+      "localizedDescription": "接入自备片源，跨设备续看影视剧。",
       "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/nuvio.png"
     }
   },
@@ -32,6 +36,7 @@
     "repo": "yfgqh/gitvault",
     "channel": "latest",
     "overrides": {
+      "localizedDescription": "发现 GitHub 项目，分类整理收藏。",
       "iconURL": "https://cdn.jsdelivr.net/gh/yfgqh/gitvault@main/GitVault/Resources/Assets.xcassets/AppLogo.imageset/AppLogo.png"
     }
   },
@@ -39,7 +44,24 @@
     "repo": "ccch1mneyyy/dsh-Go",
     "assetPattern": "*-ios-unsigned.ipa",
     "overrides": {
+      "localizedDescription": "在手机上运行或远程操控编程助手。",
       "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/dshgo.png"
+    }
+  },
+  {
+    "repo": "Xanerix/guoapp",
+    "assetPattern": "guoapp-*.ipa",
+    "overrides": {
+      "localizedDescription": "搜索影视剧，追踪新集更新。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/guoapp.png"
+    }
+  },
+  {
+    "repo": "yescomputer/Roost",
+    "assetPattern": "Roost-v*-unsigned.ipa",
+    "overrides": {
+      "localizedDescription": "浏览 X（推特）帖子，过滤广告。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/roost.png"
     }
   }
 ]

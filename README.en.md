@@ -44,6 +44,8 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%
 | Nuvio | 1.0.1 | iPhone / iPad | 2026-11-21 | [GitHub Releases](https://github.com/NuvioMedia/NuvioMobile/releases) |
 | GitVault | 3.7.1 | iPhone / iPad | 2026-11-28 | [GitHub Releases](https://github.com/yfgqh/gitvault/releases) |
 | DSH Go | 2.1.2 | iPhone / iPad | 2026-12-19 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| GuoApp | 2.0.6 | iPhone / iPad | 2026-12-02 | [GitHub Releases](https://github.com/Xanerix/guoapp/releases) |
+| Roost | 1.3.0 | iPhone / iPad | 2026-12-18 | [GitHub Releases](https://github.com/yescomputer/Roost/releases) |
 
 <!-- APPS_TABLE_END -->
 
@@ -73,6 +75,7 @@ The repository and channel usually suffice. Add these fields when you need them:
 
 - If a Release has multiple IPAs, add `"assetPattern": "*-ios-unsigned.ipa"` to select one. Filename matching ignores case.
 - To change how the app appears, set `name`, `developerName`, `localizedDescription`, `iconURL`, or `tintColor` under `overrides`.
+- Summarize each app in one short Chinese sentence based on its upstream README. Set `overrides.localizedDescription` to that sentence. The script also uses it as the app’s `subtitle` for the single-line listing in LiveContainer.
 - If the script cannot read the permissions in the signature, check the actual permissions. List their keys in `overrides.entitlements`.
 
 ### Import from the publisher's source

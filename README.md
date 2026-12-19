@@ -44,6 +44,8 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%
 | Nuvio | 1.0.1 | iPhone / iPad | 2026-11-21 | [GitHub Releases](https://github.com/NuvioMedia/NuvioMobile/releases) |
 | GitVault | 3.7.1 | iPhone / iPad | 2026-11-28 | [GitHub Releases](https://github.com/yfgqh/gitvault/releases) |
 | DSH Go | 2.1.2 | iPhone / iPad | 2026-12-19 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| GuoApp | 2.0.6 | iPhone / iPad | 2026-12-02 | [GitHub Releases](https://github.com/Xanerix/guoapp/releases) |
+| Roost | 1.3.0 | iPhone / iPad | 2026-12-18 | [GitHub Releases](https://github.com/yescomputer/Roost/releases) |
 
 <!-- APPS_TABLE_END -->
 
@@ -73,6 +75,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%
 
 - 同一 Release 有多个 IPA：加 `"assetPattern": "*-ios-unsigned.ipa"` 选定一个。文件名匹配不区分大小写。
 - 需要自定义展示信息：在 `overrides` 中填 `name`、`developerName`、`localizedDescription`、`iconURL` 或 `tintColor`。
+- 为每个应用参考上游 README 写一句简短的中文功能简介，填入 `overrides.localizedDescription`。脚本同时将它写入应用的 `subtitle`，供 LiveContainer 列表单行显示。
 - 脚本报告无法读取签名中的权限：核对实际权限，并在 `overrides.entitlements` 中列出权限键。
 
 ### 从发布者的软件源导入
