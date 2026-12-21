@@ -2,23 +2,23 @@
 
 <img src="ipa/icons/idockhub.png" alt="iDockHub 标志" width="96" height="96">
 
-[English](README.en.md) · [![更新 IPA 软件源](https://github.com/bevelic/iDockHub/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/bevelic/iDockHub/actions/workflows/update-ipa-source.yml)
+[English](README.en.md) · [![更新 IPA 软件源](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml)
 
 iDockHub 把 GitHub Releases 和应用发布者的软件源汇到同一个订阅地址，供 LiveContainer 和 SideStore 使用。每个应用最多保留 3 个版本，IPA 仍由上游提供。
 
 ## 订阅软件源
 
-复制 [jsDelivr 加速地址](https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/source.json)：
+复制 [jsDelivr 加速地址](https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/source.json)：
 
 ```text
-https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/source.json
+https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/source.json
 ```
 
 1. 在 LiveContainer 中打开 **Sources**。如果用 SideStore，先打开 **Browse**，再点 **Sources**。
 2. 点 **+**，粘贴软件源地址。
 3. 确认添加。
 
-如果 CDN 暂不可用，或需要绕过 CDN 缓存查看更新，请用 [GitHub Raw 备用地址](https://raw.githubusercontent.com/bevelic/iDockHub/main/ipa/source.json)。
+如果 CDN 暂不可用，或需要绕过 CDN 缓存查看更新，请用 [GitHub Raw 备用地址](https://raw.githubusercontent.com/barogram/iDockHub/main/ipa/source.json)。
 
 <details>
 <summary>客户端直达链接</summary>
@@ -89,7 +89,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%
   "bundleIdentifier": "com.google.ios.youtube",
   "devices": ["iPhone", "iPad"],
   "overrides": {
-    "iconURL": "https://cdn.jsdelivr.net/gh/bevelic/iDockHub@main/ipa/icons/uyouenhanced.png"
+    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/uyouenhanced.png"
   }
 }
 ```
@@ -103,7 +103,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%
 
 ## 运行同步
 
-GitHub Actions 每 3 小时安排一次同步。推送清单或同步脚本的变更到 `main` 也会触发同步。需要立即运行时，在 [Actions](https://github.com/bevelic/iDockHub/actions/workflows/update-ipa-source.yml) 中点 **Run workflow**。
+GitHub Actions 每 3 小时安排一次同步。推送清单或同步脚本的变更到 `main` 也会触发同步。需要立即运行时，在 [Actions](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml) 中点 **Run workflow**。
 
 在仓库根目录运行以下命令。需要 Python 3.9 或更高版本，无需安装依赖。可以通过环境变量 `GITHUB_TOKEN` 向 GitHub API 鉴权。
 
