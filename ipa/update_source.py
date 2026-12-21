@@ -27,7 +27,7 @@ MAX_VERSIONS = 3
 CHANNELS = {"stable", "latest", "nightly", "prerelease"}
 APP_FIELDS = {"name", "developerName", "localizedDescription", "iconURL", "tintColor", "entitlements"}
 SOURCE = {
-    "name": "iDockHub IPA Source",
+    "name": "BevelicGallery",
     "subtitle": "个人自维护 iOS 开源应用源",
     "description": "收录来自 GitHub Releases 和项目维护者软件源的 IPA。每 3 小时检查一次更新。",
     "identifier": "com.bevelic.idockhub",
