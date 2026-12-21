@@ -71,5 +71,14 @@
       "localizedDescription": "用 AI 挑出清晰照片，清理相似照片。",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/photocleaner.png"
     }
+  },
+  {
+    "repo": "JustLookAtNow/pt_mate",
+    "assetPattern": "pt_mate-*-unsigned.ipa",
+    "overrides": {
+      "name": "PT Mate",
+      "localizedDescription": "跨 PT 站点搜索种子，管理下载任务。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/ptmate.png"
+    }
   }
 ]
