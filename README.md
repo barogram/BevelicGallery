@@ -26,8 +26,8 @@ https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/source.json
 GitHub README 不提供可点击的应用协议链接。在支持这些协议的环境中，可以用以下地址打开添加页面：
 
 ```text
-livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%40main%2Fipa%2Fsource.json
-sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%40main%2Fipa%2Fsource.json
+livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
+sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
 ```
 
 </details>

@@ -26,8 +26,8 @@ Use the [GitHub Raw URL](https://raw.githubusercontent.com/barogram/iDockHub/mai
 GitHub README files do not make app protocol links clickable. Use these URLs in an app that supports them:
 
 ```text
-livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%40main%2Fipa%2Fsource.json
-sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbevelic%2FiDockHub%40main%2Fipa%2Fsource.json
+livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
+sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
 ```
 
 </details>
