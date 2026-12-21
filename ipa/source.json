@@ -321,6 +321,15 @@
       },
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "10",
+          "date": "2026-12-21",
+          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.4.0...v1.5.0",
+          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.5.0/Roost-v1.5.0-unsigned.ipa",
+          "size": 24674822,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "9",
           "date": "2026-12-21",
@@ -336,15 +345,6 @@
           "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.3.0...v1.3.1",
           "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.3.1/Roost-v1.3.1-unsigned.ipa",
           "size": 24258598,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.3.0",
-          "buildVersion": "7",
-          "date": "2026-12-18",
-          "localizedDescription": "**Full Changelog**: https://github.com/yescomputer/Roost/compare/v1.2.2...v1.3.0",
-          "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.3.0/Roost-v1.3.0-unsigned.ipa",
-          "size": 24165341,
           "minOSVersion": "26.0"
         }
       ],
@@ -363,6 +363,15 @@
         }
       },
       "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "4",
+          "date": "2026-12-21",
+          "localizedDescription": "## PhotoCleaner v1.2.0\n\n全面同步 NeatMac v1.5.1 – v1.5.2 的照片清理、多图对比、视频播放、通知样式定制与浅色/暗色界面对比度优化，要求 **iOS 17.0+**。\n\n### 照片清理体验升级\n- **所有缩略图统一原始比例完整展示（Aspect-Fit）**：将相似连拍、随手截图、模糊废片、大视频及分组列表缩略图全部改为 `.scaledToFit()` 原始比例呈现，彻底告别方形裁切导致人物头部缺失或画面看不全的问题。\n- **「已忽略」升级为第 5 个独立子页面**：无需扫描即可直达；已忽略照片组以 `96×96` 原始比例缩略图带直观展示（默认展示前 6 张并支持 `+N` 一键展开、点击全屏放大预览），单项忽略媒体以网格展示并支持随时恢复。\n- **全屏灯箱支持原生视频播放与底部胶片条**：\n  - 「大视频/录屏」接入原生 `AVKit.VideoPlayer`，支持本机与 iCloud 视频按需串流播放，切图或关闭时自动暂停释放资源。\n  - 新增底部可点击缩略图胶片条、左右悬浮翻页箭头及外接键盘 `← / → / Esc`",
+          "downloadURL": "https://github.com/bevelic/PhotoCleaner/releases/download/v1.2.0/PhotoCleaner-v1.2.0-ios-unsigned.ipa",
+          "size": 3970588,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.1.0",
           "buildVersion": "2",

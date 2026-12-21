@@ -337,6 +337,25 @@
     "config": "8b9582e2fc7db78f77f9c0f412225afcf7d2e0300a27e85c984091b7363f238e",
     "bundleIdentifier": "yes.computer.roost",
     "assets": {
+      "[916833999,\"2026-12-21T16:41:05Z\",24674822,\"sha256:377396d703793c7effdbb6014e56725149cd5ce69ea27a922597f09b71c51d9a\"]": {
+        "bundleIdentifier": "yes.computer.roost",
+        "version": "1.5.0",
+        "buildVersion": "10",
+        "name": "Roost",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Use Face ID to confirm exporting diagnostic reports.",
+          "NSPhotoLibraryAddUsageDescription": "Roost adds the photos and videos you choose to save. It never reads your library."
+        },
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "needsEntitlementsOverride": false
+      },
       "[913271292,\"2026-12-21T00:46:52Z\",24444314,\"sha256:ba030324434e924f78e8e9bdc1d2f44f0386ceb8d09d943b5450844a11864393\"]": {
         "bundleIdentifier": "yes.computer.roost",
         "version": "1.4.0",
@@ -374,25 +393,6 @@
           "com.apple.security.application-groups"
         ],
         "needsEntitlementsOverride": false
-      },
-      "[901080200,\"2026-12-18T12:47:52Z\",24165341,\"sha256:5ef57143cda3a35d88d10c54c66faea11f50ca0f865501bc8f23640c82d09701\"]": {
-        "bundleIdentifier": "yes.computer.roost",
-        "version": "1.3.0",
-        "buildVersion": "7",
-        "name": "Roost",
-        "minOSVersion": "26.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Use Face ID to confirm exporting diagnostic reports.",
-          "NSPhotoLibraryAddUsageDescription": "Roost adds the photos and videos you choose to save. It never reads your library."
-        },
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "needsEntitlementsOverride": false
       }
     },
     "devices": [
@@ -404,6 +404,22 @@
     "config": "9f5acd8cc1cae0cb72d8bb94e43552384fad87836ee72b3c107abf20875335e2",
     "bundleIdentifier": "com.photocleaner.ios",
     "assets": {
+      "[916198872,\"2026-12-21T14:16:46Z\",3970588,\"sha256:0f9877e1371d4055010b885e55f634f9e094b00ef404d17d729351e1e20a845a\"]": {
+        "bundleIdentifier": "com.photocleaner.ios",
+        "version": "1.2.0",
+        "buildVersion": "4",
+        "name": "PhotoCleaner",
+        "minOSVersion": "17.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "PhotoCleaner 需要访问您的系统照片图库（包括 iCloud 照片）以识别相似照片，并在您确认后将选中的重复照片移至「最近删除」。"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[915845322,\"2026-12-21T12:50:27Z\",3795536,\"sha256:f8bf4d57d1f76bfbde7eab79eefb3fda33754c3713f61cef5f9d43f689af2ea9\"]": {
         "bundleIdentifier": "com.photocleaner.ios",
         "version": "1.1.0",
