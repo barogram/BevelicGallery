@@ -64,7 +64,7 @@ class CheckedRedirect(HTTPRedirectHandler):
 def open_url(url, check, headers=None):
     check(url)
     return build_opener(CheckedRedirect(check)).open(
-        Request(url, headers={"User-Agent": "iDockHub", **(headers or {})}), timeout=15
+        Request(url, headers={"User-Agent": "BevelicGallery", **(headers or {})}), timeout=15
     )
 
 

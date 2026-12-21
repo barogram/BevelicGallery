@@ -1,6 +1,6 @@
 {
   "arichornlover/uyouenhanced:com.google.ios.youtube": {
-    "config": "3dcd2b5ed9d91c78412b40933cb772abb65c50ce2b9327db907a5a96d9c8e5da",
+    "config": "1fccfac9fea6c5d7addd2404fe3944926dca4e571d552a1b9d724a64b47a857c",
     "bundleIdentifier": "com.google.ios.youtube",
     "assets": {},
     "devices": [
@@ -9,7 +9,7 @@
     ]
   },
   "xitrix/itorrent": {
-    "config": "0167092c41dbbf2425274364669723358b16d052f336a315b0196c98bf134a28",
+    "config": "d485f1d09a54e77edc330506c261a60e846991160bf23bbc7a131c532263def5",
     "bundleIdentifier": "com.xitrix.iTorrent2",
     "assets": {
       "[817536762,\"2026-12-01T13:25:01Z\",25073464,\"sha256:28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721\"]": {
@@ -74,7 +74,7 @@
     ]
   },
   "starfallan/pilinara": {
-    "config": "d9b5033ae57eedf867c248ad3fafe606453c3f9c3955e3198f786de094a472b7",
+    "config": "c3f1a4680bbaadd229051de2787b292dc63ccebf64106a4262f4fbdc97c9ce5a",
     "bundleIdentifier": "com.example.pilinara",
     "assets": {
       "[853873721,\"2026-12-09T05:25:03Z\",26751816,\"sha256:1f237392d987d599e013705c26f1208c22ab2f9b9b9e76a9dceac76482ea91a1\"]": {
@@ -141,7 +141,7 @@
     ]
   },
   "nuviomedia/nuviomobile": {
-    "config": "efc8e500dcf98d2954a113ba54f9ede6dde29401f895e63cb53bf9874b17b2ec",
+    "config": "72d2ff23fb41a002cd63fd6735432c54d430a9ef082260b47ecfa5400d29b94d",
     "bundleIdentifier": "com.nuvio.media",
     "assets": {
       "[774025874,\"2026-11-21T01:34:36Z\",69936384,\"sha256:3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90\"]": {
@@ -191,7 +191,7 @@
     ]
   },
   "ccch1mneyyy/dsh-go": {
-    "config": "0e26b3df6b8983c9d8bcefd909d5c73c9cd8a6c17b6c291573899b8f8ffdc121",
+    "config": "ac75bb2ed29c454126ac4e4232b1a12c070da00f13399d040297bc2e801f9135",
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "assets": {
       "[911010069,\"2026-12-20T14:23:25Z\",171337977,\"sha256:c75006063a1f04003c186af1fde5b61d2846dad786d7e6b2328a2a5b0af29ce7\"]": {
@@ -282,7 +282,7 @@
     ]
   },
   "xanerix/guoapp": {
-    "config": "21a8c4e8408f5c35a64281ae1d306802df5fe4293cd8a8830b7d3f1f854ae426",
+    "config": "10bfac0f0e528c3b027b5355cf94cc033fdc616186c9fc53a2d69059937ef1b8",
     "bundleIdentifier": "com.yingshib.xg",
     "assets": {
       "[820505545,\"2026-12-02T03:56:22Z\",49682434,\"sha256:01847b326afe3a51fc07436e7db231076c40de4f85cc594081e752a7e9ddf08b\"]": {
@@ -334,7 +334,7 @@
     ]
   },
   "yescomputer/roost": {
-    "config": "8a5de66714be81f163fc9190bda19be79ad8ca8855129ffdf02a1d88e839b455",
+    "config": "8b9582e2fc7db78f77f9c0f412225afcf7d2e0300a27e85c984091b7363f238e",
     "bundleIdentifier": "yes.computer.roost",
     "assets": {
       "[913271292,\"2026-12-21T00:46:52Z\",24444314,\"sha256:ba030324434e924f78e8e9bdc1d2f44f0386ceb8d09d943b5450844a11864393\"]": {
@@ -401,7 +401,7 @@
     ]
   },
   "bevelic/photocleaner": {
-    "config": "1059a3e0c037da697dd3c110fe61ba815fc3bfed64d6c8cf311317535b011c51",
+    "config": "9f5acd8cc1cae0cb72d8bb94e43552384fad87836ee72b3c107abf20875335e2",
     "bundleIdentifier": "com.photocleaner.ios",
     "assets": {
       "[915010019,\"2026-12-21T09:22:35Z\",3360158,\"sha256:50f9e76f7f02fc4062426e1f8db4446d7d06aeb7f730123446248ef86e6c7b00\"]": {

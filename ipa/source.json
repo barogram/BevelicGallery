@@ -3,8 +3,8 @@
   "subtitle": "个人自维护 iOS 开源应用源",
   "description": "收录来自 GitHub Releases 和项目维护者软件源的 IPA。每 3 小时检查一次更新。",
   "identifier": "com.bevelic.idockhub",
-  "sourceURL": "https://raw.githubusercontent.com/barogram/iDockHub/main/ipa/source.json",
-  "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/idockhub.png",
+  "sourceURL": "https://raw.githubusercontent.com/barogram/BevelicGallery/main/ipa/source.json",
+  "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/bevelicgallery.png",
   "tintColor": "5DA9F3",
   "apps": [
     {
@@ -12,7 +12,7 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "arichornlover & Various Contributors",
       "localizedDescription": "看 YouTube 视频，自动跳过赞助片段。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/uyouenhanced.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced.png",
       "tintColor": "#e81e8a",
       "appPermissions": {
         "privacy": {
@@ -74,7 +74,7 @@
       "bundleIdentifier": "com.xitrix.iTorrent2",
       "developerName": "XITRIX",
       "localizedDescription": "用种子文件或磁力链接下载资源。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/itorrent.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/itorrent.png",
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups",
@@ -120,7 +120,7 @@
       "bundleIdentifier": "com.example.pilinara",
       "developerName": "Starfallan",
       "localizedDescription": "看哔哩哔哩视频，自定义弹幕样式。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/pilinara.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/pilinara.png",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -166,7 +166,7 @@
       "bundleIdentifier": "com.nuvio.media",
       "developerName": "NuvioMedia",
       "localizedDescription": "接入自备片源，跨设备续看影视剧。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/nuvio.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/nuvio.png",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -214,7 +214,7 @@
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "developerName": "ccch1mneyyy",
       "localizedDescription": "在手机上运行或远程操控编程助手。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/dshgo.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/dshgo.png",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
@@ -268,7 +268,7 @@
       "bundleIdentifier": "com.yingshib.xg",
       "developerName": "Xanerix",
       "localizedDescription": "搜索影视剧，追踪新集更新。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/guoapp.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/guoapp.png",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
@@ -309,7 +309,7 @@
       "bundleIdentifier": "yes.computer.roost",
       "developerName": "yescomputer",
       "localizedDescription": "浏览 X（推特）帖子，过滤广告。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/roost.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/roost.png",
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
@@ -355,7 +355,7 @@
       "bundleIdentifier": "com.photocleaner.ios",
       "developerName": "bevelic",
       "localizedDescription": "用 AI 挑出清晰照片，清理相似照片。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/photocleaner.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/photocleaner.png",
       "appPermissions": {
         "entitlements": [],
         "privacy": {

@@ -200,7 +200,7 @@ def inspect_asset(asset):
         raise ValueError("IPA 大小超出软件源可用范围")
     checksum = hashlib.sha256()
     with tempfile.TemporaryFile() as file:
-        with urlopen(Request(url.geturl(), headers={"User-Agent": "iDockHub"}), timeout=15) as response:
+        with urlopen(Request(url.geturl(), headers={"User-Agent": "BevelicGallery"}), timeout=15) as response:
             while chunk := response.read(MIB):
                 if file.tell() + len(chunk) > size:
                     raise ValueError("IPA 实际大小大于 GitHub 标注值")

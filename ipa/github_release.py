@@ -10,7 +10,7 @@ from ipa_metadata import inspect_asset
 def github(repo, token, endpoint=""):
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "iDockHub",
+        "User-Agent": "BevelicGallery",
         "X-GitHub-Api-Version": "2022-11-28",
     }
     if token:

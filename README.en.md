@@ -1,33 +1,37 @@
-# iDockHub
+<img src="ipa/icons/bevelicgallery.png" alt="BevelicGallery logo" width="96" height="96">
 
-<img src="ipa/icons/idockhub.png" alt="iDockHub logo" width="96" height="96">
+# BevelicGallery
 
-[简体中文](README.md) · [![Update the IPA source](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml)
+[简体中文](README.md) · [![Update the IPA source](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml)
 
-iDockHub combines GitHub Releases and publisher sources in one subscription for LiveContainer and SideStore. It keeps up to three versions per app. The IPA files stay with their original hosts.
+BevelicGallery brings iPhone and iPad apps from GitHub Releases and publisher feeds to LiveContainer and SideStore. It checks for updates every three hours and lists up to three versions per app. Downloads come directly from the publishers.
 
-## Add the source
+## Subscribe
 
-Copy the [jsDelivr URL](https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/source.json) to load the source through the CDN:
+Copy the [GitHub Raw feed](https://raw.githubusercontent.com/barogram/BevelicGallery/main/ipa/source.json) into your client.
 
 ```text
-https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/source.json
+https://raw.githubusercontent.com/barogram/BevelicGallery/main/ipa/source.json
 ```
 
-1. Open **Sources** in LiveContainer. In SideStore, open **Browse** first, then tap **Sources**.
-2. Tap **+** and paste the source URL.
-3. Confirm that you want to add the source.
+| Client | Steps |
+| --- | --- |
+| LiveContainer | Open **Sources** → **+**, paste the URL and confirm. |
+| SideStore | Open **Browse** → **Sources** → **+**, paste the URL and confirm. |
 
-Use the [GitHub Raw URL](https://raw.githubusercontent.com/barogram/iDockHub/main/ipa/source.json) if the CDN is unavailable or still shows an older copy.
+If GitHub Raw is slow, use the [jsDelivr mirror](https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/source.json). The mirror may show older versions until its cache refreshes.
+
+> **Existing subscribers** · If your URL still contains `iDockHub`, switch to the new URL above. The source identifier is unchanged.
+
 
 <details>
-<summary>Links that open the apps</summary>
+<summary>jsDelivr · Links that open the apps</summary>
 
 GitHub README files do not make app protocol links clickable. Use these URLs in an app that supports them:
 
 ```text
-livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
-sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
+livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicGallery%40main%2Fipa%2Fsource.json
+sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicGallery%40main%2Fipa%2Fsource.json
 ```
 
 </details>
@@ -57,10 +61,17 @@ The same subscription lists iPhone and iPad apps. The device column applies to t
 Open [`ipa/apps.json`](ipa/apps.json) and add an entry to the array. Use a public repository with a downloadable `.ipa` file attached to a GitHub Release.
 
 ```json
-{ "repo": "jxxghp/MoviePilot-App" }
+{
+  "repo": "bevelic/PhotoCleaner",
+  "assetPattern": "PhotoCleaner-v*-ios-unsigned.ipa",
+  "overrides": {
+    "localizedDescription": "用 AI 挑出清晰照片，清理相似照片。",
+    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/photocleaner.png"
+  }
+}
 ```
 
-This entry tracks stable MoviePilot releases. The list already contains MoviePilot. Replace its repository name in the example with the `owner/repo` you want to add. The script reads the app ID, name, version, build number, and permissions from the IPA. If you omit the icon, it uses the GitHub repository owner's avatar.
+This example uses the existing PhotoCleaner entry. For another app, change the repository, filename pattern, Chinese summary and icon. Use a 256 × 256 PNG from the publisher in `ipa/icons/`. The script reads the bundle ID, name, version, build and permissions from the IPA.
 
 | Release type | Setting | What the source keeps |
 | --- | --- | --- |
@@ -90,7 +101,7 @@ Use `sourceURL` to import an app. This is the entry for uYouEnhanced:
   "bundleIdentifier": "com.google.ios.youtube",
   "devices": ["iPhone", "iPad"],
   "overrides": {
-    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/uyouenhanced.png"
+    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced.png"
   }
 }
 ```
@@ -104,7 +115,7 @@ The script checks the file header and size and skips expired downloads. If an ol
 
 ## Run the sync
 
-GitHub Actions schedules a sync every three hours. A push to `main` that changes the app list or sync code also starts a run. To start a run yourself, select **Run workflow** in [Actions](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml).
+GitHub Actions schedules a sync every three hours. A push to `main` that changes the app list or sync code also starts a run. To start a run yourself, select **Run workflow** in [Actions](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml).
 
 Run this command from the repository root. Use Python 3.9 or later. You do not need to install any dependencies. Set `GITHUB_TOKEN` in your environment if you want to authenticate to the GitHub API.
 
@@ -120,7 +131,7 @@ The script generates the source, both app tables, and a cache of IPA metadata. T
 | --- | --- |
 | [`ipa/apps.json`](ipa/apps.json) | App list that you edit |
 | [`ipa/source.json`](ipa/source.json) | Generated source |
-| [`ipa/icons/`](ipa/icons/) | The iDockHub logo in SVG and PNG, plus app icons from publishers |
+| [`ipa/icons/`](ipa/icons/) | The BevelicGallery logo in SVG and PNG, plus app icons from publishers |
 | `ipa/.sync-state.json` | Generated cache that prevents repeat IPA downloads |
 | [`ipa/update_source.py`](ipa/update_source.py) | Read the app list, combine both inputs, and update the source and tables |
 | [`ipa/github_release.py`](ipa/github_release.py) | Select GitHub releases and their IPA files |

@@ -6,14 +6,14 @@
     "devices": ["iPhone", "iPad"],
     "overrides": {
       "localizedDescription": "看 YouTube 视频，自动跳过赞助片段。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/uyouenhanced.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced.png"
     }
   },
   {
     "repo": "XITRIX/iTorrent",
     "overrides": {
       "localizedDescription": "用种子文件或磁力链接下载资源。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/itorrent.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/itorrent.png"
     }
   },
   {
@@ -21,7 +21,7 @@
     "assetPattern": "PiliNara_ios_*.ipa",
     "overrides": {
       "localizedDescription": "看哔哩哔哩视频，自定义弹幕样式。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/pilinara.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/pilinara.png"
     }
   },
   {
@@ -29,7 +29,7 @@
     "channel": "latest",
     "overrides": {
       "localizedDescription": "接入自备片源，跨设备续看影视剧。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/nuvio.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/nuvio.png"
     }
   },
   {
@@ -45,7 +45,7 @@
     "assetPattern": "*-ios-unsigned.ipa",
     "overrides": {
       "localizedDescription": "在手机上运行或远程操控编程助手。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/dshgo.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/dshgo.png"
     }
   },
   {
@@ -53,7 +53,7 @@
     "assetPattern": "guoapp-*.ipa",
     "overrides": {
       "localizedDescription": "搜索影视剧，追踪新集更新。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/guoapp.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/guoapp.png"
     }
   },
   {
@@ -61,7 +61,7 @@
     "assetPattern": "Roost-v*-unsigned.ipa",
     "overrides": {
       "localizedDescription": "浏览 X（推特）帖子，过滤广告。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/roost.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/roost.png"
     }
   },
   {
@@ -69,7 +69,7 @@
     "assetPattern": "PhotoCleaner-v*-ios-unsigned.ipa",
     "overrides": {
       "localizedDescription": "用 AI 挑出清晰照片，清理相似照片。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/photocleaner.png"
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/photocleaner.png"
     }
   }
 ]

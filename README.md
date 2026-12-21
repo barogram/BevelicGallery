@@ -1,33 +1,37 @@
-# iDockHub
+<img src="ipa/icons/bevelicgallery.png" alt="BevelicGallery 标志" width="96" height="96">
 
-<img src="ipa/icons/idockhub.png" alt="iDockHub 标志" width="96" height="96">
+# BevelicGallery
 
-[English](README.en.md) · [![更新 IPA 软件源](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml)
+[English](README.en.md) · [![更新 IPA 软件源](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml)
 
-iDockHub 把 GitHub Releases 和应用发布者的软件源汇到同一个订阅地址，供 LiveContainer 和 SideStore 使用。每个应用最多保留 3 个版本，IPA 仍由上游提供。
+在 LiveContainer 或 SideStore 里订阅 BevelicGallery，即可浏览来自 GitHub Releases 和开发者软件源的 iPhone、iPad 应用。每 3 小时检查更新，每款应用最多保留 3 个版本，安装包由上游直接提供。
 
-## 订阅软件源
+## 添加订阅
 
-复制 [jsDelivr 加速地址](https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/source.json)：
+复制下方的 [GitHub Raw 订阅地址](https://raw.githubusercontent.com/barogram/BevelicGallery/main/ipa/source.json)，粘贴到客户端。
 
 ```text
-https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/source.json
+https://raw.githubusercontent.com/barogram/BevelicGallery/main/ipa/source.json
 ```
 
-1. 在 LiveContainer 中打开 **Sources**。如果用 SideStore，先打开 **Browse**，再点 **Sources**。
-2. 点 **+**，粘贴软件源地址。
-3. 确认添加。
+| 客户端 | 添加步骤 |
+| --- | --- |
+| LiveContainer | 打开「源」→ 点「+」→ 粘贴地址并确认 |
+| SideStore | 打开「浏览」→「源」→ 点「+」→ 粘贴地址并确认 |
 
-如果 CDN 暂不可用，或需要绕过 CDN 缓存查看更新，请用 [GitHub Raw 备用地址](https://raw.githubusercontent.com/barogram/iDockHub/main/ipa/source.json)。
+如果 GitHub Raw 访问较慢，可使用 [jsDelivr 镜像](https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/source.json)。镜像有缓存，可能稍晚显示新版本。
+
+> **已有订阅** · 如果地址中仍包含 `iDockHub`，建议换用上方新地址。软件源标识保持不变。
+
 
 <details>
-<summary>客户端直达链接</summary>
+<summary>使用 jsDelivr 镜像的客户端直达链接</summary>
 
 GitHub README 不提供可点击的应用协议链接。在支持这些协议的环境中，可以用以下地址打开添加页面：
 
 ```text
-livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
-sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub%40main%2Fipa%2Fsource.json
+livecontainer://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicGallery%40main%2Fipa%2Fsource.json
+sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicGallery%40main%2Fipa%2Fsource.json
 ```
 
 </details>
@@ -57,10 +61,17 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub
 打开 [`ipa/apps.json`](ipa/apps.json)，在数组中加入一条。通常只需要公开仓库的名称，且仓库须在 GitHub Release 中提供可直接下载的 `.ipa` 文件。
 
 ```json
-{ "repo": "jxxghp/MoviePilot-App" }
+{
+  "repo": "bevelic/PhotoCleaner",
+  "assetPattern": "PhotoCleaner-v*-ios-unsigned.ipa",
+  "overrides": {
+    "localizedDescription": "用 AI 挑出清晰照片，清理相似照片。",
+    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/photocleaner.png"
+  }
+}
 ```
 
-这条配置追踪 MoviePilot 的稳定版。清单里已有 MoviePilot，新增时请把示例中的仓库名换成你的 `owner/repo`。脚本从 IPA 读取应用标识、名称、版本、构建号和权限。未指定图标时，使用 GitHub 仓库所有者的头像。
+示例取自已收录的 PhotoCleaner。添加其他应用时，请替换仓库名、文件名匹配规则、中文简介和图标地址。将官方图标处理为 256 × 256 PNG，放在 `ipa/icons/` 下。脚本会从 IPA 读取应用标识、名称、版本、构建号和权限。
 
 | 发布方式 | 配置 | 收录规则 |
 | --- | --- | --- |
@@ -90,7 +101,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub
   "bundleIdentifier": "com.google.ios.youtube",
   "devices": ["iPhone", "iPad"],
   "overrides": {
-    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/uyouenhanced.png"
+    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced.png"
   }
 }
 ```
@@ -104,7 +115,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FiDockHub
 
 ## 运行同步
 
-GitHub Actions 每 3 小时安排一次同步。推送清单或同步脚本的变更到 `main` 也会触发同步。需要立即运行时，在 [Actions](https://github.com/barogram/iDockHub/actions/workflows/update-ipa-source.yml) 中点 **Run workflow**。
+GitHub Actions 每 3 小时安排一次同步。推送清单或同步脚本的变更到 `main` 也会触发同步。需要立即运行时，在 [Actions](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml) 中点 **Run workflow**。
 
 在仓库根目录运行以下命令。需要 Python 3.9 或更高版本，无需安装依赖。可以通过环境变量 `GITHUB_TOKEN` 向 GitHub API 鉴权。
 
@@ -120,7 +131,7 @@ python3 ipa/update_source.py
 | --- | --- |
 | [`ipa/apps.json`](ipa/apps.json) | 手动维护的应用清单 |
 | [`ipa/source.json`](ipa/source.json) | 生成的软件源 |
-| [`ipa/icons/`](ipa/icons/) | iDockHub 标志的 SVG 原稿和 PNG，以及上游应用的图标 |
+| [`ipa/icons/`](ipa/icons/) | BevelicGallery 标志的 SVG 原稿和 PNG，以及上游应用的图标 |
 | `ipa/.sync-state.json` | 生成的缓存，避免重复下载同一个 IPA |
 | [`ipa/update_source.py`](ipa/update_source.py) | 读取清单，汇总两个来源，更新软件源和应用表 |
 | [`ipa/github_release.py`](ipa/github_release.py) | 选择 GitHub Release 渠道和 IPA |
