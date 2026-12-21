@@ -404,6 +404,22 @@
     "config": "9f5acd8cc1cae0cb72d8bb94e43552384fad87836ee72b3c107abf20875335e2",
     "bundleIdentifier": "com.photocleaner.ios",
     "assets": {
+      "[915845322,\"2026-12-21T12:50:27Z\",3795536,\"sha256:f8bf4d57d1f76bfbde7eab79eefb3fda33754c3713f61cef5f9d43f689af2ea9\"]": {
+        "bundleIdentifier": "com.photocleaner.ios",
+        "version": "1.1.0",
+        "buildVersion": "2",
+        "name": "PhotoCleaner",
+        "minOSVersion": "17.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "PhotoCleaner 需要访问您的系统照片图库（包括 iCloud 照片）以识别相似照片，并在您确认后将选中的重复照片移至「最近删除」。"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[915010019,\"2026-12-21T09:22:35Z\",3360158,\"sha256:50f9e76f7f02fc4062426e1f8db4446d7d06aeb7f730123446248ef86e6c7b00\"]": {
         "bundleIdentifier": "com.photocleaner.ios",
         "version": "1.0.0",
