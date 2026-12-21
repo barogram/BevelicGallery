@@ -63,5 +63,13 @@
       "localizedDescription": "浏览 X（推特）帖子，过滤广告。",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/roost.png"
     }
+  },
+  {
+    "repo": "bevelic/PhotoCleaner",
+    "assetPattern": "PhotoCleaner-v*-ios-unsigned.ipa",
+    "overrides": {
+      "localizedDescription": "用 AI 挑出清晰照片，清理相似照片。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/photocleaner.png"
+    }
   }
 ]

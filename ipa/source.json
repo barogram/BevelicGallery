@@ -349,6 +349,31 @@
         }
       ],
       "subtitle": "浏览 X（推特）帖子，过滤广告。"
+    },
+    {
+      "name": "PhotoCleaner",
+      "bundleIdentifier": "com.photocleaner.ios",
+      "developerName": "bevelic",
+      "localizedDescription": "用 AI 挑出清晰照片，清理相似照片。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/iDockHub@main/ipa/icons/photocleaner.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "PhotoCleaner 需要访问您的系统照片图库（包括 iCloud 照片）以识别相似照片，并在您确认后将选中的重复照片移至「最近删除」。"
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "localizedDescription": "## PhotoCleaner v1.0.0\n\n原生 iOS AI 智能相似照片清理应用（SwiftUI + Apple Vision + PhotoKit + 多协议视觉大模型），要求 **iOS 17.0+**。\n\n### 核心功能\n- **Apple Vision 本机 Neural Engine 极速聚类**：在设备端提取视觉特征并按相似度与时间窗口分组，支持 iCloud 照片按需加载缩略图，默认严格匹配以减少误聚合。\n- **人脸优先清晰度评分**：对相似组照片自动检测人脸区域并在高分辨率下评估面部清晰度。\n- **多协议自定义视觉大模型**：内置 MiniMax、OpenAI、Google Gemini、Anthropic Claude、通义千问、智谱 GLM、硅基流动、OpenRouter、Ollama 与 LM Studio 预设，支持思考深度、模型列表动态获取与三档送审分辨率。\n- **永久忽略与防误删保护**：\n  - 支持「永久忽略相似组」及保留子集自动忽略，并可随时管理已忽略记录。\n  - AI 评分前两名分差 `< 5` 分时自动高亮「需人工确认」，不自动勾",
+          "downloadURL": "https://github.com/bevelic/PhotoCleaner/releases/download/v1.0.0/PhotoCleaner-v1.0.0-ios-unsigned.ipa",
+          "size": 3360158,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "用 AI 挑出清晰照片，清理相似照片。"
     }
   ],
   "news": []
