@@ -194,6 +194,33 @@
     "config": "ac75bb2ed29c454126ac4e4232b1a12c070da00f13399d040297bc2e801f9135",
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "assets": {
+      "[922941767,\"2026-12-22T17:28:16Z\",171934776,\"sha256:1c3834717ac9299a562147c14f83f97da1bf1a49625a00b03d01e5626eb6ad39\"]": {
+        "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+        "version": "2.3.0",
+        "buildVersion": "1",
+        "name": "DSH Go",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+          "NSMicrophoneUsageDescription": "Used for voice input.",
+          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[911010069,\"2026-12-20T14:23:25Z\",171337977,\"sha256:c75006063a1f04003c186af1fde5b61d2846dad786d7e6b2328a2a5b0af29ce7\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
         "version": "2.2.0",
@@ -224,33 +251,6 @@
       "[903801456,\"2026-12-19T01:00:45Z\",170557456,\"sha256:5b70810149dc8a365d4d726d5b58673a1a9fece3b95ffd5ec0da4639a9cd0375\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
         "version": "2.1.2",
-        "buildVersion": "1",
-        "name": "DSH Go",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
-          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
-          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
-          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
-          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
-          "NSMicrophoneUsageDescription": "Used for voice input.",
-          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
-          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
-          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
-          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
-        },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[901780494,\"2026-12-18T15:43:26Z\",170492291,\"sha256:87e38759db0d1f38b4569ff0f4f95be75d945ef2d9c18bce0bea8a5076e2c309\"]": {
-        "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-        "version": "2.1.1",
         "buildVersion": "1",
         "name": "DSH Go",
         "minOSVersion": "15.0",
@@ -449,58 +449,6 @@
         "privacy": {
           "NSPhotoLibraryUsageDescription": "PhotoCleaner 需要访问您的系统照片图库（包括 iCloud 照片）以识别相似照片，并在您确认后将选中的重复照片移至「最近删除」。"
         },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      }
-    },
-    "devices": [
-      "iPhone",
-      "iPad"
-    ]
-  },
-  "justlookatnow/pt_mate": {
-    "config": "ab73ac210ef0e2ceaf9d9d2e62a30a811bb4fa6ee4baa571c2c3a10cd503c558",
-    "bundleIdentifier": "com.example.flutterApplicationMTeam",
-    "assets": {
-      "[914351296,\"2026-12-21T06:19:38Z\",15700294,\"sha256:b87abc42097a08b2a769425ab64c6aec605d1ef410eb45ffe2508b3f88515406\"]": {
-        "bundleIdentifier": "com.example.flutterApplicationMTeam",
-        "version": "3.0.0",
-        "buildVersion": "199",
-        "name": "PT Mate",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {},
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[879885522,\"2026-12-14T13:43:18Z\",14505075,\"sha256:c8e3eb6a444b19e8b12075ee24ef63c0f407615f93e2356923af9a38f3147f32\"]": {
-        "bundleIdentifier": "com.example.flutterApplicationMTeam",
-        "version": "2.29.10",
-        "buildVersion": "198",
-        "name": "PT Mate",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {},
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[811338135,\"2026-11-30T05:51:14Z\",14138482,\"sha256:9ea4ac02fcc625abb55658e07513d862972d9bf14a8e5d669825140ecc16fcfb\"]": {
-        "bundleIdentifier": "com.example.flutterApplicationMTeam",
-        "version": "2.29.9",
-        "buildVersion": "197",
-        "name": "PT Mate",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {},
         "entitlements": [],
         "needsEntitlementsOverride": false
       }
