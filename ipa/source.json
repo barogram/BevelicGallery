@@ -210,6 +210,60 @@
       "subtitle": "发现 GitHub 项目，分类整理收藏。"
     },
     {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "localizedDescription": "在手机上运行或远程操控编程助手。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/dshgo.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+          "NSMicrophoneUsageDescription": "Used for voice input.",
+          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "localizedDescription": "**手机与平板安装：**\r\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\r\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\r\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap)（159.8 MiB）\r\n\r\n**桌面端安装（Windows / m",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "size": 171934776,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.2.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.2.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0-setup.exe)**（67.0 MiB，支持一键安装与自动更新）；免安装便携版：[`dsh-go-windows-x64-2.2.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-windows-x64-2.2.0.zip)（98.6 MiB）。\n\n**Linux x64 桌面端一键运行包（推荐，单文件 AppImage）",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "size": 171337977,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.2",
+          "buildVersion": "1",
+          "date": "2026-12-19",
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.2-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-2.1.2-arm64.apk)。**\r\n\r\n**Windows 桌面端一键安装包（推荐）：下载 [`dsh-go-windows-x64-2.1.2-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2-setup.exe)**（66.4 MiB，含四步安装向导、应用内自动更新与全新水晶成员轮盘）；免安装便携版：[`dsh-go-windows-x64-2.1.2.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.2/dsh-go-windows-x64-2.1.2.zip)（97.9 MiB）。\r\n\r\n`update.json` 和 `SHA",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+          "size": 170557456,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "在手机上运行或远程操控编程助手。"
+    },
+    {
       "name": "GuoApp",
       "bundleIdentifier": "com.yingshib.xg",
       "developerName": "Xanerix",
