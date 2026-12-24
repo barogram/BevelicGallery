@@ -337,6 +337,25 @@
     "config": "8b9582e2fc7db78f77f9c0f412225afcf7d2e0300a27e85c984091b7363f238e",
     "bundleIdentifier": "yes.computer.roost",
     "assets": {
+      "[934434267,\"2026-12-24T12:37:30Z\",24790724,\"sha256:5f9055633a29ef51bb72d7b561e2412de0297d52351c379faea8e5e81d95e466\"]": {
+        "bundleIdentifier": "yes.computer.roost",
+        "version": "1.7.0",
+        "buildVersion": "12",
+        "name": "Roost",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Use Face ID to confirm exporting diagnostic reports.",
+          "NSPhotoLibraryAddUsageDescription": "Roost adds the photos and videos you choose to save. It never reads your library."
+        },
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "needsEntitlementsOverride": false
+      },
       "[920793128,\"2026-12-22T09:46:19Z\",24770610,\"sha256:f4312b7cad2bb3cae303c46fbe33878c005d49583b2d0503a830d11b608ba777\"]": {
         "bundleIdentifier": "yes.computer.roost",
         "version": "1.6.0",
@@ -360,25 +379,6 @@
         "bundleIdentifier": "yes.computer.roost",
         "version": "1.5.0",
         "buildVersion": "10",
-        "name": "Roost",
-        "minOSVersion": "26.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Use Face ID to confirm exporting diagnostic reports.",
-          "NSPhotoLibraryAddUsageDescription": "Roost adds the photos and videos you choose to save. It never reads your library."
-        },
-        "entitlements": [
-          "com.apple.security.application-groups"
-        ],
-        "needsEntitlementsOverride": false
-      },
-      "[913271292,\"2026-12-21T00:46:52Z\",24444314,\"sha256:ba030324434e924f78e8e9bdc1d2f44f0386ceb8d09d943b5450844a11864393\"]": {
-        "bundleIdentifier": "yes.computer.roost",
-        "version": "1.4.0",
-        "buildVersion": "9",
         "name": "Roost",
         "minOSVersion": "26.0",
         "devices": [
