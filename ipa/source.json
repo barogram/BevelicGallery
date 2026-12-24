@@ -132,6 +132,15 @@
       },
       "versions": [
         {
+          "version": "2.2.2",
+          "buildVersion": "6344",
+          "date": "2026-12-24",
+          "localizedDescription": "## 2.2.2 -[Anastasya] - 2026-12-24\n\n说明：本版本合并了上游修改与部分近期修复，暂未合并 Refa UI 相关大改动，等待后续版本再看。替换了失效的空降助手地址，并且修复了第三方 CDN 无法打开部分视频的问题，旧版本的推荐尽快更新\n\n本版重点：新增双指双击开关弹幕、过滤列表筛选、AI 多P上下文与跨P跳转、可搜索虚拟化选择器、修复了第三方 CDN 无法加载部分视频的问题，SponsorBlock 切换 ReBSB 节点与 AIGC 标签支持、合集多P一键缓存及 Windows SMTC 时间轴控制；重写弹幕合并大幅提速；上游带来 Flutter 3.50.2、通知栏切集、听视频连播与直播弹幕/SC 纯文本复制；重点修复小窗缩放/生命周期、CDN 换源、直播间菜单崩溃、音量增强与 Linux 打包问题。\n\n### Added\n- **双指双击快捷开关弹幕**：移动端双指双击开关弹幕，可在弹幕设置中开关（默认开启）。（#534）\n- **过滤列表支持筛选**：关键词过滤与屏蔽用户弹窗新增「筛选」栏，校验失败自动退出筛选态定位报错。（#540）\n- **S",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.2/PiliNara_ios_2.2.2%2B6344.ipa",
+          "size": 26864765,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.2.1",
           "buildVersion": "6286",
           "date": "2026-12-09",
@@ -147,15 +156,6 @@
           "localizedDescription": "⚠️ New MPV 说明：仅替换 MPV，解码器为原生 DX11 硬解（非 DX11 copy），效率更高；上游已回退，维护有限，可能存在问题，请自行斟酌。\r\n\r\n## 2.2.0 -[Aha] - 2026-11-09\r\n\r\n本版的改动：搜索关键词能用 `#` 直接按视频标签筛选，AI 对话能在生成到一半时停下来，推荐页的来源改成可排序的多，支持三种推荐源同时拉取。上游这轮更新了全量数据 zip 导入导出、缓存时可选音质、分P/分集/合集面板重做、离线缓存补字幕与章节、楼中楼评论树、专栏合集、用户主页重构、桌面悬停预览，Linux 接入 MPRIS 并换掉自带 WebView。\r\n\r\n修的问题里比较要紧的是音量超过 100% 破音、杀进程后点「等待中」条目续不上、桌面触屏模式下偶发把鼠标当成第二根手指，导致无法触控快进快退，以及长按倍速时切集后倍速没恢复。\r\n\r\n### Added\r\n\r\n- **仅 WiFi 自动播放**：播放设置新增开关（默认关）。开启后手机在蜂窝网络下进入视频详情页不再自动起播，WiFi、桌面端与开关关闭时的行为保持原样；进页面后中途换网络不重新判定。（#39",
           "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.0/PiliNara_ios_2.2.0%2B6231.ipa",
           "size": 26646283,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.1.6",
-          "buildVersion": "6077",
-          "date": "2026-10-17",
-          "localizedDescription": "小更新：\r\n将离线缓存模块完全重构，跟随上游的相关改动，但是新增了手动文件夹和相关功能\r\n修复了部分番剧因为存在智能修复画质导致播放失败的问题\r\n同步了上游的最新修改，如新增评论的直接跳转等，详细可自行查看上游的更新日志\r\n\r\n**Full Changelog**: https://github.com/Starfallan/PiliNara/compare/2.1.6...2.6.1.1",
-          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.1.6.1/PiliNara_ios_2.1.6%2B6077.ipa",
-          "size": 25967643,
           "minOSVersion": "15.0"
         }
       ],

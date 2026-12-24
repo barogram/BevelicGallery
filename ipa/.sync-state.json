@@ -77,6 +77,25 @@
     "config": "c3f1a4680bbaadd229051de2787b292dc63ccebf64106a4262f4fbdc97c9ce5a",
     "bundleIdentifier": "com.example.pilinara",
     "assets": {
+      "[932512526,\"2026-12-24T05:18:33Z\",26864765,\"sha256:c223738f1a852d75288bf8428e071b2d079d94ff66d76dd3208b8ed43ee26c13\"]": {
+        "bundleIdentifier": "com.example.pilinara",
+        "version": "2.2.2",
+        "buildVersion": "6344",
+        "name": "PiliNara",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
+          "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
+          "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
+          "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[853873721,\"2026-12-09T05:25:03Z\",26751816,\"sha256:1f237392d987d599e013705c26f1208c22ab2f9b9b9e76a9dceac76482ea91a1\"]": {
         "bundleIdentifier": "com.example.pilinara",
         "version": "2.2.1",
@@ -100,25 +119,6 @@
         "bundleIdentifier": "com.example.pilinara",
         "version": "2.2.0",
         "buildVersion": "6231",
-        "name": "PiliNara",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSAppleMusicUsageDescription": "App需要您的同意,才能访问媒体资料库",
-          "NSCameraUsageDescription": "App需要您的同意,才能访问相册",
-          "NSLocalNetworkUsageDescription": "需要访问本地网络以发现和连接 DLNA 投屏设备",
-          "NSPhotoLibraryUsageDescription": "请允许APP保存图片到相册"
-        },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[649730151,\"2026-10-17T06:16:16Z\",25967643,\"sha256:59648d537bd1627533c93df2513811d3ee466d48d839a5f0842e964ce68cdb98\"]": {
-        "bundleIdentifier": "com.example.pilinara",
-        "version": "2.1.6",
-        "buildVersion": "6077",
         "name": "PiliNara",
         "minOSVersion": "15.0",
         "devices": [
