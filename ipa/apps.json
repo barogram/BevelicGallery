@@ -80,5 +80,13 @@
       "localizedDescription": "跨 PT 站点搜索种子，管理下载任务。",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/ptmate.png"
     }
+  },
+  {
+    "repo": "barogram/CFDeck",
+    "assetPattern": "CFDeck-*-unsigned.ipa",
+    "overrides": {
+      "localizedDescription": "管理 Cloudflare DNS、隧道和 R2 存储。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/cfdeck.png"
+    }
   }
 ]

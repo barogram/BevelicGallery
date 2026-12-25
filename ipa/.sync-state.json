@@ -457,5 +457,47 @@
       "iPhone",
       "iPad"
     ]
+  },
+  "barogram/cfdeck": {
+    "config": "06c01ddc321cd94cb173b339c3e18728d8302c44806ba0eba7ca9dda1e1b63aa",
+    "bundleIdentifier": "io.github.barogram.cfdeck.apple",
+    "assets": {
+      "[938101105,\"2026-12-25T02:43:57Z\",3945218,\"sha256:04fd699e1c7c400025cce2bbe75368db16a45439ef750d3c93e3789958744ad3\"]": {
+        "bundleIdentifier": "io.github.barogram.cfdeck.apple",
+        "version": "0.0.4",
+        "buildVersion": "4",
+        "name": "CFDeck",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "连接你配置的 Headscale 和 Pangolin 实例。"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
+      "[935987323,\"2026-12-24T18:03:02Z\",3418640,\"sha256:50f5451d53a17f71566a3741ace3b267aa29cb35b91f4bd49a6526885b3dccb3\"]": {
+        "bundleIdentifier": "io.github.barogram.cfdeck.apple",
+        "version": "0.0.1",
+        "buildVersion": "1",
+        "name": "CFDeck",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "连接你配置的 Headscale 和 Pangolin 实例。"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      }
+    },
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
   }
 }

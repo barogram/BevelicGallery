@@ -392,6 +392,40 @@
         }
       ],
       "subtitle": "用 AI 挑出清晰照片，清理相似照片。"
+    },
+    {
+      "name": "CFDeck",
+      "bundleIdentifier": "io.github.barogram.cfdeck.apple",
+      "developerName": "barogram",
+      "localizedDescription": "管理 Cloudflare DNS、隧道和 R2 存储。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/cfdeck.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "连接你配置的 Headscale 和 Pangolin 实例。"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.0.4",
+          "buildVersion": "4",
+          "date": "2026-12-25",
+          "localizedDescription": "\n- 在「设置」开启「显示 API 令牌管理」，可分别管理 Cloudflare 账户令牌与用户令牌。支持按站点、账户、用户选择权限，核对允许和拒绝规则，设置有效期、来源 IP，停用、启用、轮换或删除令牌。\n- Workers 新增定时触发器、workers.dev 与预览地址开关、日志与标签配置、双版本分流。\n- Pages 新增生产与预览变量、密钥、构建设置、Git 分支部署、缓存清理、部署日志与 Functions 兼容性设置。\n- 空统计不再误报权限不足，打开模型目录不再发送空搜索参数。\n\nEnable **Show API token management** in Settings to manage Cloudflare account and user tokens. Review permissions, scope, lifetime and IP restrictions before submitting. This release also adds Workers scheduling and traffic splits, Pages environmen",
+          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.4/CFDeck-0.0.4-unsigned.ipa",
+          "size": 3945218,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-24",
+          "localizedDescription": "\nCFDeck for iPhone and iPad, built with SwiftUI. The native edition starts a new version series. Older cross-platform releases retain their tags.\n\n- Connect with an account ID and token, import JSON or launch with environment variables. Local sessions restore without Keychain prompts.\n- Manage sites, DNS, TLS, tunnels, Access, R2, redirects and Email Routing. Inspect deployments, manage Workers and Pages, and review AI Gateway and Workers AI usage.\n- Switch between Simplified Chinese and English",
+          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.1/CFDeck-0.0.1-unsigned.ipa",
+          "size": 3418640,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "管理 Cloudflare DNS、隧道和 R2 存储。"
     }
   ],
   "news": []
