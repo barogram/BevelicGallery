@@ -407,6 +407,15 @@
       },
       "versions": [
         {
+          "version": "0.0.10",
+          "buildVersion": "10",
+          "date": "2026-12-25",
+          "localizedDescription": "\n- 修复邮件路由将普通转发规则误判为复杂规则、无法保存的问题。规则名称可以留空。\n- 编辑后直接点「保存」，核对收件别名、处理方式和启用状态，再点「确认保存」。保存前检查远端变更，提交后重新读取规则核对结果。\n\n- Fixed a bug that blocked edits to standard Email Routing rules. Unnamed rules can keep their names blank.\n- Tap Save to review the alias, action and status. CFDeck checks for conflicting edits before saving and reads the rule back afterward.\n\n[权限指南 / Permissions](https://github.com/barogram/CFDeck/blob/main/docs/token-permissions.md) · [安装说明 / Installation](https://github.com/barogram/CFD",
+          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.10/CFDeck-0.0.10-unsigned.ipa",
+          "size": 6767869,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.0.9",
           "buildVersion": "9",
           "date": "2026-12-25",
@@ -422,15 +431,6 @@
           "localizedDescription": "\n设置新增「软件更新」，也可以在连接账户前从「更多选项」进入。自动检查默认关闭，开启后在使用时每 24 小时检查一次 GitHub 正式版。Mac 自动下载、核验发布签名和安装包，下次启动时备份并替换旧版，也可以立即重启安装。iPhone 和 iPad 可下载并保存 IPA，安装仍需自行签名。\n\nFind Software Update in Settings or More options before connecting an account. Opt in to checks on launch or return to the foreground, at most once every 24 hours. Mac downloads verified updates and keeps a backup when installing at next launch. You can also restart to install immediately. On iPhone and iPad, save the IPA and sign it before installa",
           "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.8/CFDeck-0.0.8-unsigned.ipa",
           "size": 6552711,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.0.6",
-          "buildVersion": "6",
-          "date": "2026-12-25",
-          "localizedDescription": "\n概览的流量图默认汇总当前账户下全部可见域名。点「全部域名」即可直接选择单个域名，切换时复用本次刷新的统计。若有域名未能加载，卡片会标明已统计的域名数量。\n\nThe overview starts with traffic across all visible domains in the current account. Choose any domain directly from the same menu. Switching uses the current snapshot, and a coverage count flags incomplete results.\n\n[权限指南 / Permissions](https://github.com/barogram/CFDeck/blob/main/docs/token-permissions.md) · [安装说明 / Installation](https://github.com/barogram/CFDeck/blob/main/docs/getting-started.md)\n\n- **Mac** · Apple",
-          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.6/CFDeck-0.0.6-unsigned.ipa",
-          "size": 6505071,
           "minOSVersion": "26.0"
         }
       ],

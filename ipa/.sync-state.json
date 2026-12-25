@@ -462,6 +462,22 @@
     "config": "06c01ddc321cd94cb173b339c3e18728d8302c44806ba0eba7ca9dda1e1b63aa",
     "bundleIdentifier": "io.github.barogram.cfdeck.apple",
     "assets": {
+      "[941105842,\"2026-12-25T14:42:37Z\",6767869,\"sha256:d579997458eb38a41e74d177dd31cd6d9a8b75e9b25ddcf9854254ed1375804b\"]": {
+        "bundleIdentifier": "io.github.barogram.cfdeck.apple",
+        "version": "0.0.10",
+        "buildVersion": "10",
+        "name": "CFDeck",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "连接你配置的局域网代理、WebDAV、Headscale 或 Pangolin 实例。"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[939495939,\"2026-12-25T08:32:00Z\",6753131,\"sha256:2ebd1a704ea531d7b1cf2a399298a95e4ce6a377cdd163bd693a57a6f141e584\"]": {
         "bundleIdentifier": "io.github.barogram.cfdeck.apple",
         "version": "0.0.9",
@@ -482,22 +498,6 @@
         "bundleIdentifier": "io.github.barogram.cfdeck.apple",
         "version": "0.0.8",
         "buildVersion": "8",
-        "name": "CFDeck",
-        "minOSVersion": "26.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "连接你配置的局域网代理、WebDAV、Headscale 或 Pangolin 实例。"
-        },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[938682589,\"2026-12-25T05:13:38Z\",6505071,\"sha256:8dcef0ea527a2db3d1bd9b115a07561855fd70dc71c933b4514924fd90d61b78\"]": {
-        "bundleIdentifier": "io.github.barogram.cfdeck.apple",
-        "version": "0.0.6",
-        "buildVersion": "6",
         "name": "CFDeck",
         "minOSVersion": "26.0",
         "devices": [
