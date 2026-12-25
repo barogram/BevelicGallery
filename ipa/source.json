@@ -402,26 +402,35 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "连接你配置的 Headscale 和 Pangolin 实例。"
+          "NSLocalNetworkUsageDescription": "连接你配置的局域网代理、WebDAV、Headscale 或 Pangolin 实例。"
         }
       },
       "versions": [
         {
-          "version": "0.0.4",
-          "buildVersion": "4",
+          "version": "0.0.9",
+          "buildVersion": "9",
           "date": "2026-12-25",
-          "localizedDescription": "\n- 在「设置」开启「显示 API 令牌管理」，可分别管理 Cloudflare 账户令牌与用户令牌。支持按站点、账户、用户选择权限，核对允许和拒绝规则，设置有效期、来源 IP，停用、启用、轮换或删除令牌。\n- Workers 新增定时触发器、workers.dev 与预览地址开关、日志与标签配置、双版本分流。\n- Pages 新增生产与预览变量、密钥、构建设置、Git 分支部署、缓存清理、部署日志与 Functions 兼容性设置。\n- 空统计不再误报权限不足，打开模型目录不再发送空搜索参数。\n\nEnable **Show API token management** in Settings to manage Cloudflare account and user tokens. Review permissions, scope, lifetime and IP restrictions before submitting. This release also adds Workers scheduling and traffic splits, Pages environmen",
-          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.4/CFDeck-0.0.4-unsigned.ipa",
-          "size": 3945218,
+          "localizedDescription": "\n- R2 的 CORS 和生命周期页面可以直接添加第一条规则。保存前核对影响范围，若桶策略已变化，会提示刷新。\n- DNS、Tunnel、Access、邮件路由、Workers 定时触发器、Pages 变量等页面保留新增入口。本机只读时，可以就地查看当前凭证、开启写入，再继续填写。云端权限不变。\n- 在「站点 → SSL/TLS」用已有 CSR 申请源站证书。私钥留在服务器上。\n- DNS 搜索在「全部域名」下点加号即可选择目标域名。批量操作和导入导出移至「更多操作」。\n\n- Add the first CORS or lifecycle rule from an empty R2 bucket policy. Review the scope before saving. CFDeck checks for changes and reads back the saved policy.\n- Create actions stay visible in DNS, Tunnel, Access, Email Routing, Worker Cron triggers, Pages v",
+          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.9/CFDeck-0.0.9-unsigned.ipa",
+          "size": 6753131,
           "minOSVersion": "26.0"
         },
         {
-          "version": "0.0.1",
-          "buildVersion": "1",
-          "date": "2026-12-24",
-          "localizedDescription": "\nCFDeck for iPhone and iPad, built with SwiftUI. The native edition starts a new version series. Older cross-platform releases retain their tags.\n\n- Connect with an account ID and token, import JSON or launch with environment variables. Local sessions restore without Keychain prompts.\n- Manage sites, DNS, TLS, tunnels, Access, R2, redirects and Email Routing. Inspect deployments, manage Workers and Pages, and review AI Gateway and Workers AI usage.\n- Switch between Simplified Chinese and English",
-          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.1/CFDeck-0.0.1-unsigned.ipa",
-          "size": 3418640,
+          "version": "0.0.8",
+          "buildVersion": "8",
+          "date": "2026-12-25",
+          "localizedDescription": "\n设置新增「软件更新」，也可以在连接账户前从「更多选项」进入。自动检查默认关闭，开启后在使用时每 24 小时检查一次 GitHub 正式版。Mac 自动下载、核验发布签名和安装包，下次启动时备份并替换旧版，也可以立即重启安装。iPhone 和 iPad 可下载并保存 IPA，安装仍需自行签名。\n\nFind Software Update in Settings or More options before connecting an account. Opt in to checks on launch or return to the foreground, at most once every 24 hours. Mac downloads verified updates and keeps a backup when installing at next launch. You can also restart to install immediately. On iPhone and iPad, save the IPA and sign it before installa",
+          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.8/CFDeck-0.0.8-unsigned.ipa",
+          "size": 6552711,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.0.6",
+          "buildVersion": "6",
+          "date": "2026-12-25",
+          "localizedDescription": "\n概览的流量图默认汇总当前账户下全部可见域名。点「全部域名」即可直接选择单个域名，切换时复用本次刷新的统计。若有域名未能加载，卡片会标明已统计的域名数量。\n\nThe overview starts with traffic across all visible domains in the current account. Choose any domain directly from the same menu. Switching uses the current snapshot, and a coverage count flags incomplete results.\n\n[权限指南 / Permissions](https://github.com/barogram/CFDeck/blob/main/docs/token-permissions.md) · [安装说明 / Installation](https://github.com/barogram/CFDeck/blob/main/docs/getting-started.md)\n\n- **Mac** · Apple",
+          "downloadURL": "https://github.com/barogram/CFDeck/releases/download/v0.0.6/CFDeck-0.0.6-unsigned.ipa",
+          "size": 6505071,
           "minOSVersion": "26.0"
         }
       ],
