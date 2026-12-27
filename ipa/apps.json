@@ -57,11 +57,14 @@
     }
   },
   {
-    "repo": "yescomputer/Roost",
-    "assetPattern": "Roost-v*-unsigned.ipa",
+    "repo": "NeoFreeBird/app",
+    "sourceURL": "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/AltSource.json",
+    "bundleIdentifier": "com.atebits.Tweetie2",
+    "devices": ["iPhone", "iPad"],
     "overrides": {
-      "localizedDescription": "浏览 X（推特）帖子，过滤广告。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/roost.png"
+      "name": "NeoFreeBird",
+      "localizedDescription": "用经典蓝鸟界面浏览 X，下载视频和音频。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/neofreebird.png"
     }
   },
   {
