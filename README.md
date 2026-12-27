@@ -58,6 +58,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 | 果多 | 2.3 | iPhone / iPad | 2026-12-27 | [作者源](https://dl.oneduo.app/source.json) |
 | 音多 | 2.3 | iPhone / iPad | 2026-12-18 | [作者源](https://dl.oneduo.app/source.json) |
 | Force Duo | 2.1 | iPhone | 2026-12-13 | [作者源](https://dl.oneduo.app/source.json) |
+| Cloudn | 1.4.2 | iPhone / iPad | 2026-11-14 | [作者源](https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json) |
 
 <!-- APPS_TABLE_END -->
 

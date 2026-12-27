@@ -541,5 +541,14 @@
     "devices": [
       "iPhone"
     ]
+  },
+  "mengangs/cloudn:com.mengangs.Cloudn": {
+    "config": "0ca3c993cd7d7390d135b62dd5fb1f1b78452f068260cabd9dbc5cb6e8a04265",
+    "bundleIdentifier": "com.mengangs.Cloudn",
+    "assets": {},
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
   }
 }

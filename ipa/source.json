@@ -596,6 +596,50 @@
         }
       ],
       "subtitle": "让旧版应用在 iPhone Duo 上全屏显示。"
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "developerName": "mengangs",
+      "localizedDescription": "网盘分享与短视频高速解析下载",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/cloudn.png",
+      "tintColor": "B4532F",
+      "appPermissions": {
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把下载的图片和视频保存到相册"
+        },
+        "entitlements": []
+      },
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-11-14",
+          "localizedDescription": "# Cloudn 1.4.2\n\n这一版新增 SideStore / AltStore 侧载软件源支持，修复 Instagram 网页登录点「完成」卡住的问题，并带来多项稳定性、解析与性能优化。\n\n## 新增与改进\n\n- **SideStore / AltStore 软件源**：新增 [altstore.json](https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json) 订阅源并在发版时自动更新；在「设置 › 更新 › 添加侧载软件源」中可一键添加到 SideStore / AltStore 或复制源地址。\n- **Instagram 网页登录修复**：支持从 `sessionid` 提取用户 ID 并补全 `ds_user_id`，实时合并页面 `document.cookie`，放宽非登录页重定向时的校验误判，并在未检测到登录态或校验失败时弹出明确提示。\n- **并发与稳定性优化**：加强下载与解析任务防重入保护、完善各网盘/视频解析器与分享扩展边界处理，提升列表滚动、实时活动与无障碍体验。\n\n## ",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+          "size": 9034290,
+          "buildVersion": "15",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-10-24",
+          "localizedDescription": "提升解析速度，并让网页嗅探更快找到视频：\n• 抖音网页验证与分享页并行解析，缩短等待时间\n• 抖音、Facebook、小黑盒、快手主页输入时预热隐藏浏览器\n• 10 分钟内重复解析同一链接直接复用结果\n• 网页嗅探同步扫描页面源码中的音视频直链\n• 新增解析耗时诊断日志记录",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.1/Cloudn-v1.4.1.ipa",
+          "size": 8979537,
+          "buildVersion": "14",
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-10-24",
+          "localizedDescription": "界面与交互打磨：\n• 支持 iPad 侧栏（iOS 18+）与拖放解析\n• 下载完成支持一键「保存」到相册或文件\n• 直链失效自动换链重试，出错提供下一步操作建议\n• 优化网页嗅探推荐标记、批量解析总进度条与无障碍支持",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.0/Cloudn-v1.4.0.ipa",
+          "size": 8947906,
+          "buildVersion": "13",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "subtitle": "网盘分享与短视频高速解析下载"
     }
   ],
   "news": []
