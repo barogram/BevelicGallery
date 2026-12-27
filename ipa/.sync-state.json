@@ -515,5 +515,30 @@
       "iPhone",
       "iPad"
     ]
+  },
+  "bevelic/omnivideo": {
+    "config": "e22df9301f4ef212ca7504d72c9372da66376dcdcdbd6a09be12e1762bdde20a",
+    "bundleIdentifier": "com.bevelic.omnivideo",
+    "assets": {
+      "[948000034,\"2026-12-26T18:35:27Z\",10836682,\"sha256:4185fabc0f6ef3e07d0456a27c8bfeb693f55ee972cb4774bc75d4b876a9ab55\"]": {
+        "bundleIdentifier": "com.bevelic.omnivideo",
+        "version": "0.1.0",
+        "buildVersion": "7",
+        "name": "OmniVideo",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "访问你添加的局域网媒体源。",
+          "NSSpeechRecognitionUsageDescription": "使用本机语音识别为选定影片生成字幕。"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      }
+    },
+    "devices": [
+      "iPhone"
+    ]
   }
 }

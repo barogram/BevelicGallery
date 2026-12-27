@@ -88,5 +88,13 @@
       "localizedDescription": "管理 Cloudflare DNS、隧道和 R2 存储。",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/cfdeck.png"
     }
+  },
+  {
+    "repo": "bevelic/OmniVideo",
+    "assetPattern": "OmniVideo*-unsigned.ipa",
+    "overrides": {
+      "localizedDescription": "下载和管理视频，支持播放、剪辑与订阅。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/omnivideo.png"
+    }
   }
 ]

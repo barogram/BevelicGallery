@@ -435,6 +435,32 @@
         }
       ],
       "subtitle": "管理 Cloudflare DNS、隧道和 R2 存储。"
+    },
+    {
+      "name": "OmniVideo",
+      "bundleIdentifier": "com.bevelic.omnivideo",
+      "developerName": "bevelic",
+      "localizedDescription": "下载和管理视频，支持播放、剪辑与订阅。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/omnivideo.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "访问你添加的局域网媒体源。",
+          "NSSpeechRecognitionUsageDescription": "使用本机语音识别为选定影片生成字幕。"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "7",
+          "date": "2026-12-26",
+          "localizedDescription": "OmniVideo v0.1.0（构建 7）适用于 Apple Silicon Mac 和 iPhone，最低系统版本为 macOS 26 和 iOS 26。\n\n## 安装\n\n- Mac 下载 `OmniVideo-macOS-arm64.zip`。应用使用本机临时签名，未经 Apple 公证。网页解析与格式转换依赖本机 `/opt/homebrew/bin/` 下的 yt-dlp、ffmpeg 和 ffprobe。\n- iPhone 下载 `OmniVideo-unsigned.ipa`，侧载时需要重新签名。分享扩展和主应用需保留相同的 App Group。已在模拟器测试，未在真机侧载验证。\n- `OmniVideo-source.zip` 包含对应源码、构建脚本和许可文件。下载三个压缩包和 `SHA256SUMS` 后可用 `shasum -a 256 -c SHA256SUMS` 校验。\n\n## 主要功能\n\n- Mac 按下载、资料库和自动化分组。队列可分别查看进行中、已暂停、已保存和异常任务。\n- 支持浏览频道、翻页、按标题与时长筛选、配置订阅和保存目录。Mac 支持剪贴板监听",
+          "downloadURL": "https://github.com/bevelic/OmniVideo/releases/download/v0.1.0/OmniVideo-unsigned.ipa",
+          "size": 10836682,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "subtitle": "下载和管理视频，支持播放、剪辑与订阅。"
     }
   ],
   "news": []
