@@ -506,5 +506,40 @@
     "devices": [
       "iPhone"
     ]
+  },
+  "81199000/oneduo:me.rrmm.douduo": {
+    "config": "69c8a4e8b81b9a7c1f74bd4332c8d5dffd8b2dd4bc1431d8e284056127345fda",
+    "bundleIdentifier": "me.rrmm.douduo",
+    "assets": {},
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
+  "81199000/oneduo:me.rrmm.hongguo": {
+    "config": "a4435525f0ded21fd22bfbbf52fd9ae53956f9b6462285b4f91243e0210ab52c",
+    "bundleIdentifier": "me.rrmm.hongguo",
+    "assets": {},
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
+  "81199000/oneduo:me.rrmm.yinduo": {
+    "config": "ed2201c0ab9c8c1a0df23069a40a56c38b8fe1833505b26db7d25a74ce453dfc",
+    "bundleIdentifier": "me.rrmm.yinduo",
+    "assets": {},
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
+  "81199000/oneduo:com.34306.forceDuo": {
+    "config": "527d964261327852fc1744d6c78193d608e8a854c6796eaa93e93de5b6ab455f",
+    "bundleIdentifier": "com.34306.forceDuo",
+    "assets": {},
+    "devices": [
+      "iPhone"
+    ]
   }
 }

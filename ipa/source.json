@@ -510,6 +510,92 @@
         }
       ],
       "subtitle": "下载和管理视频，支持播放、剪辑与订阅。"
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "OneDuo",
+      "localizedDescription": "浏览抖音视频，收藏作品并投屏播放。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/douduo.png",
+      "tintColor": "FE2C55",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-25",
+          "localizedDescription": "DouDuo 3.3.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n关注不走失\n项目在 GitHub 81199000/DouDuo，点个 Star、关注 @81199000，避免走失。官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "size": 25364557
+        },
+        {
+          "version": "3.2.0",
+          "date": "2026-12-24",
+          "localizedDescription": "DouDuo 3.2.0\n\n包为未签名 IPA，需要自行签名安装。\n\n新增功能\n- 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n- 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n- 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n- 视频弹幕显示官方表情，输入条加了表情面板\n\n优化\n- 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n修复\n- 登录被抖音作废时会提示重新登录\n- 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n- 评论面板开合时，右侧按钮不再压在面板上\n\n使用前要知道\n- 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n关注不走失\n项目在 Git",
+          "downloadURL": "https://dl.oneduo.app/douduo/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "size": 25280361
+        }
+      ],
+      "subtitle": "浏览抖音视频，收藏作品并投屏播放。"
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "OneDuo",
+      "localizedDescription": "看红果短剧，关注演员和创作者。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/guoduo.png",
+      "tintColor": "EE3B45",
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-12-27",
+          "localizedDescription": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」\n\n修复\n- 「继续观看」按观看时间排序，看完退回来停在刚看的那部\n- 手动横屏后，切出去再回来不会转回竖屏\n- 画中画按钮不再失灵\n- 详情里换季后点集，能正常换季播放\n- 推荐里滑回同一部剧时，播放页会正常重建\n- 未登录时，点头像和说明文字也能登录\n- Duo 内屏出现定位箭头时，进度圈仍贴合时间和信号\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v2.3/GuoDuo-2.3-unsigned.ipa",
+          "size": 16661124
+        },
+        {
+          "version": "2.2",
+          "date": "2026-12-25",
+          "localizedDescription": "果多 2.2 · 壁纸广场新界面 · 默认清晰度和倍速\n\n壁纸广场\n- 换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 横屏、竖屏都收，可以按横竖筛选；不连电视也能逛\n- 抖音作品显示原作者和原链接，可以复制；作者开放下载的才能分享\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n播放和设置\n- 设置里新增默认清晰度、默认倍速、铺满全屏\n- 「更多」里的清晰度、倍速、弹幕、定时关闭、投到电视，直接在气泡里选\n\n修复\n- 点榜单里的剧不再弹回榜单；筛选页和排行榜点剧直接进详情\n- 删掉的观看记录不再回来\n- 片源放不出来时自动换一路重试\n\n使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n\n关注不走失\n项目在 GitHub 81199000/GuoDuo，官网 oneduo.app 是长期固定入口。",
+          "downloadURL": "https://dl.oneduo.app/guoduo/v2.2/GuoDuo-2.2-unsigned.ipa",
+          "size": 16519079
+        }
+      ],
+      "subtitle": "看红果短剧，关注演员和创作者。"
+    },
+    {
+      "name": "音多",
+      "bundleIdentifier": "me.rrmm.yinduo",
+      "developerName": "OneDuo",
+      "localizedDescription": "聚合多平台音乐，播放歌曲和管理歌单。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/yinduo.png",
+      "tintColor": "E8553D",
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2026-12-18",
+          "localizedDescription": "音多 2.3\n- 设置新增「储存空间」：查看占用，缓存上限可选 512M / 1G / 2G / 5G / 不限，超出自动清理；可一键清理缓存，下载的歌不受影响\n- 底栏滚筒长按菜单顶部可直接切换单曲循环 / 随机 / 顺序播放\n- 导出歌单改用「存储到」面板选位置并显示存到哪，同时自动存一份到 文件 › 我的 iPhone › 音多\n- 导出的歌单文件名带来源和时间，不再互相覆盖\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.3/YinDuo-2.3-unsigned.ipa",
+          "size": 67719796
+        }
+      ],
+      "subtitle": "聚合多平台音乐，播放歌曲和管理歌单。"
+    },
+    {
+      "name": "Force Duo",
+      "bundleIdentifier": "com.34306.forceDuo",
+      "developerName": "OneDuo",
+      "localizedDescription": "让旧版应用在 iPhone Duo 上全屏显示。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/forceduo.png",
+      "tintColor": "5E5CE6",
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-13",
+          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
+          "downloadURL": "https://dl.oneduo.app/forceduo/v2.1/ForceDuo-2.1-unsigned.ipa",
+          "size": 534724
+        }
+      ],
+      "subtitle": "让旧版应用在 iPhone Duo 上全屏显示。"
     }
   ],
   "news": []

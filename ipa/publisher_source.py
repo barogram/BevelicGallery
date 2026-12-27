@@ -145,6 +145,22 @@ def read_app(config, limit):
         app for app in source["apps"]
         if isinstance(app, dict) and (not bundle or app.get("bundleIdentifier") == bundle)
     ]
+    # OneDuo 等旧版源按版本分行。仅合并明确选中的同一应用。
+    if len(apps) > 1 and bundle and all(
+        "downloadURL" in row and not row.get("versions") for row in apps
+    ):
+        versions = []
+        for row in apps:
+            try:
+                timestamp = published_at(str(row.get("versionDate", "")))
+            except (ValueError, OverflowError) as exc:
+                print(f"警告：跳过 {repo} 的一条旧版记录：{exc}。")
+                continue
+            versions.append((timestamp, row))
+        if not versions:
+            raise ValueError("发布者软件源没有有效的版本日期")
+        latest = max(versions, key=lambda item: item[0])[1]
+        apps = [{**latest, "versions": [version_entries(row)[0] for _, row in versions]}]
     if len(apps) != 1:
         raise ValueError("发布者软件源中找不到唯一的应用。请核对 bundleIdentifier")
 
