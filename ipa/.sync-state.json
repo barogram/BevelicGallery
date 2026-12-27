@@ -483,7 +483,7 @@
     ]
   },
   "barogram/cfdeck": {
-    "config": "06c01ddc321cd94cb173b339c3e18728d8302c44806ba0eba7ca9dda1e1b63aa",
+    "config": "5b09a49b8d4303ba40a6354f4943239c0c8029c0c53763e29e3830946a816449",
     "bundleIdentifier": "io.github.barogram.cfdeck.apple",
     "assets": {
       "[945122719,\"2026-12-26T07:33:59Z\",7709744,\"sha256:bba56ca3bc1a2c4fbfc0bb870d5b11886e463d2af2bf47e5f55eeb04f700f77f\"]": {
