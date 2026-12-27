@@ -104,7 +104,7 @@ Use `sourceURL` to import an app. This is the entry for uYouEnhanced:
   "bundleIdentifier": "com.google.ios.youtube",
   "devices": ["iPhone", "iPad"],
   "overrides": {
-    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced.png"
+    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced-v2.png"
   }
 }
 ```

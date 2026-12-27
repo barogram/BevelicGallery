@@ -104,7 +104,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
   "bundleIdentifier": "com.google.ios.youtube",
   "devices": ["iPhone", "iPad"],
   "overrides": {
-    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced.png"
+    "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced-v2.png"
   }
 }
 ```
