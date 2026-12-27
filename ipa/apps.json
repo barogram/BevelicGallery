@@ -74,6 +74,7 @@
   },
   {
     "repo": "JustLookAtNow/pt_mate",
+    "channel": "latest",
     "assetPattern": "pt_mate-*-unsigned.ipa",
     "overrides": {
       "name": "PT Mate",

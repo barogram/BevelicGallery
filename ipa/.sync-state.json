@@ -458,6 +458,30 @@
       "iPad"
     ]
   },
+  "justlookatnow/pt_mate": {
+    "config": "c6e6756d52abb5374aeb90c9a77a4f7b5c9a5c7fa050a66218809dd13a78a1e4",
+    "bundleIdentifier": "com.github.justlookatnow.ptmate",
+    "assets": {
+      "[922140724,\"2026-12-22T14:41:03Z\",15711420,\"sha256:165baba1a1b8f51a607d8be5809da51f33850c183bea869eac8155f6107f66fb\"]": {
+        "bundleIdentifier": "com.github.justlookatnow.ptmate",
+        "version": "3.0.1",
+        "buildVersion": "200",
+        "name": "PT Mate",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {},
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      }
+    },
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
   "barogram/cfdeck": {
     "config": "06c01ddc321cd94cb173b339c3e18728d8302c44806ba0eba7ca9dda1e1b63aa",
     "bundleIdentifier": "io.github.barogram.cfdeck.apple",

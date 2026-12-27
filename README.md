@@ -51,6 +51,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 | GuoApp | 2.0.6 | iPhone / iPad | 2026-12-02 | [GitHub Releases](https://github.com/Xanerix/guoapp/releases) |
 | Roost | 1.7.0 | iPhone / iPad | 2026-12-24 | [GitHub Releases](https://github.com/yescomputer/Roost/releases) |
 | PhotoCleaner | 1.2.0 | iPhone / iPad | 2026-12-21 | [GitHub Releases](https://github.com/bevelic/PhotoCleaner/releases) |
+| PT Mate | 3.0.1 | iPhone / iPad | 2026-12-22 | [GitHub Releases](https://github.com/JustLookAtNow/pt_mate/releases) |
 | CFDeck | 0.1.4 | iPhone / iPad | 2026-12-26 | [GitHub Releases](https://github.com/barogram/CFDeck/releases) |
 | OmniVideo | 0.1.0 | iPhone | 2026-12-26 | [GitHub Releases](https://github.com/bevelic/OmniVideo/releases) |
 
