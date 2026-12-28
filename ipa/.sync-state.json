@@ -140,32 +140,6 @@
       "iPad"
     ]
   },
-  "nuviomedia/nuviomobile": {
-    "config": "72d2ff23fb41a002cd63fd6735432c54d430a9ef082260b47ecfa5400d29b94d",
-    "bundleIdentifier": "com.nuvio.media",
-    "assets": {
-      "[774025874,\"2026-11-21T01:34:36Z\",69936384,\"sha256:3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90\"]": {
-        "bundleIdentifier": "com.nuvio.media",
-        "version": "1.0.1",
-        "buildVersion": "160",
-        "name": "Nuvio",
-        "minOSVersion": "16.1",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
-        },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      }
-    },
-    "devices": [
-      "iPhone",
-      "iPad"
-    ]
-  },
   "yfgqh/gitvault": {
     "config": "3093fabea99d21946edc9695d4727ee1c0fa674f2390c226176076014532a191",
     "bundleIdentifier": "com.yfgqh.gitvault",
@@ -486,6 +460,22 @@
     "config": "e22df9301f4ef212ca7504d72c9372da66376dcdcdbd6a09be12e1762bdde20a",
     "bundleIdentifier": "com.bevelic.omnivideo",
     "assets": {
+      "[956290074,\"2026-12-28T04:54:08Z\",10972023,\"sha256:5764c05c9126433c7721aec87817d1dc7a42bc4535e03f9531a4e41ed8e61efa\"]": {
+        "bundleIdentifier": "com.bevelic.omnivideo",
+        "version": "0.1.1",
+        "buildVersion": "9",
+        "name": "OmniVideo",
+        "minOSVersion": "26.0",
+        "devices": [
+          "iPhone"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "访问你添加的局域网媒体源。",
+          "NSSpeechRecognitionUsageDescription": "使用本机语音识别为选定影片生成字幕。"
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[948000034,\"2026-12-26T18:35:27Z\",10836682,\"sha256:4185fabc0f6ef3e07d0456a27c8bfeb693f55ee972cb4774bc75d4b876a9ab55\"]": {
         "bundleIdentifier": "com.bevelic.omnivideo",
         "version": "0.1.0",

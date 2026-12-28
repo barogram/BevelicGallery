@@ -45,7 +45,6 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 | uYouEnhanced | 21.49.5 | iPhone / iPad | 2026-12-16 | [作者源](https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/main/apps.json) |
 | iTorrent | 2.3.0 | iPhone / iPad | 2026-12-01 | [GitHub Releases](https://github.com/XITRIX/iTorrent/releases) |
 | PiliNara | 2.2.2 | iPhone / iPad | 2026-12-24 | [GitHub Releases](https://github.com/Starfallan/PiliNara/releases) |
-| Nuvio | 1.0.1 | iPhone / iPad | 2026-11-21 | [GitHub Releases](https://github.com/NuvioMedia/NuvioMobile/releases) |
 | GitVault | 3.7.1 | iPhone / iPad | 2026-11-28 | [GitHub Releases](https://github.com/yfgqh/gitvault/releases) |
 | DSH Go | 2.3.0 | iPhone / iPad | 2026-12-22 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
 | GuoApp | 2.0.6 | iPhone / iPad | 2026-12-02 | [GitHub Releases](https://github.com/Xanerix/guoapp/releases) |
@@ -53,7 +52,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 | PhotoCleaner | 1.2.0 | iPhone / iPad | 2026-12-21 | [GitHub Releases](https://github.com/bevelic/PhotoCleaner/releases) |
 | PT Mate | 3.0.1 | iPhone / iPad | 2026-12-22 | [GitHub Releases](https://github.com/JustLookAtNow/pt_mate/releases) |
 | CFDeck | 0.1.4 | iPhone / iPad | 2026-12-26 | [GitHub Releases](https://github.com/barogram/CFDeck/releases) |
-| OmniVideo | 0.1.0 | iPhone | 2026-12-26 | [GitHub Releases](https://github.com/bevelic/OmniVideo/releases) |
+| OmniVideo | 0.1.1 | iPhone | 2026-12-28 | [GitHub Releases](https://github.com/bevelic/OmniVideo/releases) |
 | 抖多 | 3.3.0 | iPhone / iPad | 2026-12-25 | [作者源](https://dl.oneduo.app/source.json) |
 | 果多 | 2.3 | iPhone / iPad | 2026-12-27 | [作者源](https://dl.oneduo.app/source.json) |
 | 音多 | 2.3 | iPhone / iPad | 2026-12-18 | [作者源](https://dl.oneduo.app/source.json) |

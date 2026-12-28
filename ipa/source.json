@@ -162,31 +162,6 @@
       "subtitle": "看哔哩哔哩视频，自定义弹幕样式。"
     },
     {
-      "name": "Nuvio",
-      "bundleIdentifier": "com.nuvio.media",
-      "developerName": "NuvioMedia",
-      "localizedDescription": "接入自备片源，跨设备续看影视剧。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/nuvio.png",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
-        }
-      },
-      "versions": [
-        {
-          "version": "1.0.1",
-          "buildVersion": "160",
-          "date": "2026-11-21",
-          "localizedDescription": "- c31c30e1 fix(player): ignore gesture insets for bottom controls on android @skoruppa  \r\n- 4baf886e fix(ios): keep downloads out of iCloud and computer backups @claude  \r\n- f81edc65 fix(debrid): match TorBox alternative-hash cache answers @WhiteGiso  \r\n- 103c5e07 fix(trakt): prevent unbounded library refresh queue @enricopro  \r\n",
-          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
-          "size": 69936384,
-          "minOSVersion": "16.1"
-        }
-      ],
-      "subtitle": "接入自备片源，跨设备续看影视剧。"
-    },
-    {
       "name": "GitVault",
       "bundleIdentifier": "com.yfgqh.gitvault",
       "developerName": "yfgqh",
@@ -499,6 +474,15 @@
         }
       },
       "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "9",
+          "date": "2026-12-28",
+          "localizedDescription": "OmniVideo v0.1.1（构建 9）支持 Apple Silicon Mac 和 iPhone，最低系统版本为 macOS 26 和 iOS 26。\n\n## 下载与保存\n\n- 在“下载 → 保存位置”保留本机资料库，或额外复制到已连接的 SMB 共享、iCloud 云盘、可写的系统文件夹或 HTTPS WebDAV 目录。导出失败时可以直接重试，保留本机原件。\n- 文件名默认使用视频标题和简短站名。YouTube 另附视频 ID。支持手动改名，多个视频可分别使用播放器标题或图注。\n- 内置浏览器支持新建、切换和关闭标签页。修复部分 X 视频使用临时播放地址时无法识别的问题，按当前帖匹配可用的 MP4。\n- 在“设置 → 网络与认证”打开站点登录窗口，完成登录后选择“保存并关闭”。切换代理设置时保留当前登录配置。\n\n## 安装\n\n- Mac 请下载 `OmniVideo-macOS-arm64.zip`。应用使用本机临时签名，未经 Apple 公证。网页解析、合并和转换需在 `/opt/homebrew/bin/` 安装 yt-dlp、ffmpeg 和 ffprobe。\n- iP",
+          "downloadURL": "https://github.com/bevelic/OmniVideo/releases/download/v0.1.1/OmniVideo-unsigned.ipa",
+          "size": 10972023,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "7",
