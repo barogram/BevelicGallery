@@ -406,12 +406,12 @@
       },
       "versions": [
         {
-          "version": "3.0.1",
-          "buildVersion": "200",
-          "date": "2026-12-22",
-          "localizedDescription": "## Changes in this release\n# release: 3.0.1\n\n## ✨新增功能\n- 封面预览支持完整显示种子长标题，标题悬浮在底部，横版封面也能居中显示。\n\n## 🐛修复问题\n- 修复从详情页返回列表时封面短暂消失的问题。\n- 提高夜间模式下种子文字的对比度，让标题更易读。\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `200`\n- Source commit: `4f0f382d38239c3c92e4e4c2c4426bc454277046`\n\n## 📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n## 💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.0.1/pt_mate-3.0.1-unsigned.ipa",
-          "size": 15711420,
+          "version": "3.1.0",
+          "buildVersion": "201",
+          "date": "2026-12-28",
+          "localizedDescription": "## Changes in this release\n# release: 3.1.0\n\n## 🎉 Highlights\n\n- **Windows 应用内更新**：支持在应用内直接下载、安装新版本并自动重启，告别手动下载安装包。旧版用户需手动安装本次更新，后续即可使用应用内更新。\n\n## ✨ 新增功能\n\n- 首页和种子详情页新增悬浮操作按钮，随滚动方向自动显示或隐藏，浏览时更加清爽。\n\n## 🐛 修复问题\n\n- 修复藏宝阁旧版站点配置无法正常使用的问题，自动迁移至新版 API，保留原有站点偏好设置。迁移后需重新授权。\n\n## 🔧 性能优化\n\n- 优化封面画廊加载体验，复用列表中已加载的图片，减少重复请求，让图片预览更加流畅。\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `201`\n- Source commit: `aa82fe65dbe11e3226c911a75e2951d5742b5bcb`",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.1.0/pt_mate-3.1.0-unsigned.ipa",
+          "size": 15738859,
           "minOSVersion": "15.0"
         }
       ],
