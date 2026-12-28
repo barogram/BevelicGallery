@@ -624,6 +624,48 @@
         }
       ],
       "subtitle": "网盘分享与短视频高速解析下载"
+    },
+    {
+      "name": "HGhubX",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "HGhubX",
+      "localizedDescription": "接入自备视频源，跨设备同步播放记录。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/hghubx.png",
+      "tintColor": "06465b",
+      "appPermissions": {
+        "privacy": {
+          "NSCameraUsageDescription": "扫描局域网设备二维码以连接并同步数据",
+          "NSLocalNetworkUsageDescription": "发现并连接同一局域网内的其他 HGhubX 设备，用于传输视频源、同步记录与跨设备接力"
+        },
+        "entitlements": []
+      },
+      "versions": [
+        {
+          "version": "3.10.0",
+          "date": "2026-12-26",
+          "localizedDescription": "HGhubX 3.10.0",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.10.0/HGhubX_3.10.0_ios.ipa",
+          "size": 8290643,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.9.3",
+          "date": "2026-12-23",
+          "localizedDescription": "支持在选集面板换季、手动关联续作和显示分集标题，修复 iOS 深色模式下状态栏与选中源名称看不清的问题。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.3/HGhubX_3.9.3_ios.ipa",
+          "size": 8208212,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "3.8.2",
+          "date": "2026-12-12",
+          "localizedDescription": "提升长剧集视频源单次查询上限，并修复诊断日志已用空间统计偏高。",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "接入自备视频源，跨设备同步播放记录。"
     }
   ],
   "news": []

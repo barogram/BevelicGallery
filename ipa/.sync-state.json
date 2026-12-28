@@ -540,5 +540,14 @@
       "iPhone",
       "iPad"
     ]
+  },
+  "zxsos/hghubx:com.hghubx.app": {
+    "config": "8bd4801c22c80ea77f9bf7a78351dedca3cd881ac5587ad1e666c6f514b5809d",
+    "bundleIdentifier": "com.hghubx.app",
+    "assets": {},
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
   }
 }
