@@ -25,14 +25,6 @@
     }
   },
   {
-    "repo": "NuvioMedia/NuvioMobile",
-    "channel": "latest",
-    "overrides": {
-      "localizedDescription": "接入自备片源，跨设备续看影视剧。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/nuvio.png"
-    }
-  },
-  {
     "repo": "yfgqh/gitvault",
     "channel": "latest",
     "overrides": {
