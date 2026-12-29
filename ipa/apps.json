@@ -137,5 +137,14 @@
       "localizedDescription": "网盘分享与短视频高速解析下载",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/cloudn.png"
     }
+  },
+  {
+    "repo": "Marchen-orz/Sshairy",
+    "assetPattern": "sshairy-*-ios-unsigned.ipa",
+    "overrides": {
+      "name": "Sshairy",
+      "localizedDescription": "通过 SSH 管理服务器，用 SFTP 传输文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/sshairy.png"
+    }
   }
 ]
