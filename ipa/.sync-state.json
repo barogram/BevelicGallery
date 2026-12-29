@@ -256,7 +256,7 @@
     ]
   },
   "xanerix/guoapp": {
-    "config": "10bfac0f0e528c3b027b5355cf94cc033fdc616186c9fc53a2d69059937ef1b8",
+    "config": "5cace2f985d664baca90f26cead10f438f654864ecd8c7108058b186a5f4553e",
     "bundleIdentifier": "com.yingshib.xg",
     "assets": {
       "[820505545,\"2026-12-02T03:56:22Z\",49682434,\"sha256:01847b326afe3a51fc07436e7db231076c40de4f85cc594081e752a7e9ddf08b\"]": {
@@ -308,7 +308,7 @@
     ]
   },
   "neofreebird/app:com.atebits.Tweetie2": {
-    "config": "761241278ca3f2331368395124427a6c715ef36a7d3138a982b9f30bf8c228e3",
+    "config": "f39ff53489dce83021e50efe7a53a82969279d7563626f1db3b547882d697187",
     "bundleIdentifier": "com.atebits.Tweetie2",
     "assets": {},
     "devices": [

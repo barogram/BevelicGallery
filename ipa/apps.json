@@ -44,6 +44,7 @@
     "repo": "Xanerix/guoapp",
     "assetPattern": "guoapp-*.ipa",
     "overrides": {
+      "name": "小果影视",
       "localizedDescription": "搜索影视剧，追踪新集更新。",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/guoapp.png"
     }
@@ -54,7 +55,7 @@
     "bundleIdentifier": "com.atebits.Tweetie2",
     "devices": ["iPhone", "iPad"],
     "overrides": {
-      "name": "NeoFreeBird",
+      "name": "Twitter",
       "localizedDescription": "用经典蓝鸟界面浏览 X，下载视频和音频。",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/neofreebird.png"
     }

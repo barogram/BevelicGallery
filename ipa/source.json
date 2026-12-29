@@ -239,7 +239,7 @@
       "subtitle": "在手机上运行或远程操控编程助手。"
     },
     {
-      "name": "GuoApp",
+      "name": "小果影视",
       "bundleIdentifier": "com.yingshib.xg",
       "developerName": "Xanerix",
       "localizedDescription": "搜索影视剧，追踪新集更新。",
@@ -280,7 +280,7 @@
       "subtitle": "搜索影视剧，追踪新集更新。"
     },
     {
-      "name": "NeoFreeBird",
+      "name": "Twitter",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "actuallyaridan, orionblur, nyaathea",
       "localizedDescription": "用经典蓝鸟界面浏览 X，下载视频和音频。",
