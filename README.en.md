@@ -4,7 +4,7 @@
 
 [简体中文](README.md) · [![Update the IPA source](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml)
 
-BevelicGallery brings iPhone and iPad apps from GitHub Releases and publisher feeds to LiveContainer and SideStore. It checks for updates every three hours and lists up to three versions per app. Downloads come directly from the publishers.
+BevelicGallery brings iPhone and iPad apps from GitHub Releases and publisher feeds to LiveContainer and SideStore. It checks for updates hourly and lists up to three versions per app. Downloads come directly from the publishers.
 
 ## Subscribe
 
@@ -122,7 +122,7 @@ The script checks the file header and size and skips expired downloads. If an ol
 
 ## Run the sync
 
-GitHub Actions schedules a sync every three hours. A push to `main` that changes the app list or sync code also starts a run. To start a run yourself, select **Run workflow** in [Actions](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml).
+GitHub Actions schedules a sync at 17 minutes past each hour. Every push to `main` also regenerates the source, sync cache and both app tables. The workflow commits only changed files. To start a run yourself, select **Run workflow** in [Actions](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml).
 
 Run this command from the repository root. Use Python 3.9 or later. You do not need to install any dependencies. Set `GITHUB_TOKEN` in your environment if you want to authenticate to the GitHub API.
 

@@ -4,7 +4,7 @@
 
 [English](README.en.md) · [![更新 IPA 软件源](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml/badge.svg?branch=main)](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml)
 
-在 LiveContainer 或 SideStore 里订阅 BevelicGallery，即可浏览来自 GitHub Releases 和开发者软件源的 iPhone、iPad 应用。每 3 小时检查更新，每款应用最多保留 3 个版本，安装包由上游直接提供。
+在 LiveContainer 或 SideStore 里订阅 BevelicGallery，即可浏览来自 GitHub Releases 和开发者软件源的 iPhone、iPad 应用。每小时检查更新，每款应用最多保留 3 个版本，安装包由上游直接提供。
 
 ## 添加订阅
 
@@ -122,7 +122,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 
 ## 运行同步
 
-GitHub Actions 每 3 小时安排一次同步。推送清单或同步脚本的变更到 `main` 也会触发同步。需要立即运行时，在 [Actions](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml) 中点 **Run workflow**。
+GitHub Actions 每小时第 17 分钟检查一次更新。每次推送到 `main` 都会重新生成软件源、同步缓存和中英文应用表，仅在内容变化时自动提交。需要立即运行时，在 [Actions](https://github.com/barogram/BevelicGallery/actions/workflows/update-ipa-source.yml) 中点 **Run workflow**。
 
 在仓库根目录运行以下命令。需要 Python 3.9 或更高版本，无需安装依赖。可以通过环境变量 `GITHUB_TOKEN` 向 GitHub API 鉴权。
 

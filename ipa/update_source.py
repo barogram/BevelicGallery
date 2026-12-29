@@ -29,7 +29,7 @@ APP_FIELDS = {"name", "developerName", "localizedDescription", "iconURL", "tintC
 SOURCE = {
     "name": "BevelicGallery",
     "subtitle": "个人自维护 iOS 开源应用源",
-    "description": "收录来自 GitHub Releases 和项目维护者软件源的 IPA。每 3 小时检查一次更新。",
+    "description": "收录来自 GitHub Releases 和项目维护者软件源的 IPA。每小时检查一次更新。",
     "identifier": "com.bevelic.idockhub",
     "sourceURL": "https://raw.githubusercontent.com/barogram/BevelicGallery/main/ipa/source.json",
     "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/bevelicgallery.png",
