@@ -606,6 +606,51 @@
         }
       ],
       "subtitle": "网盘分享与短视频高速解析下载"
+    },
+    {
+      "name": "Sshairy",
+      "bundleIdentifier": "dev.sshairy.sshairy",
+      "developerName": "Marchen-orz",
+      "localizedDescription": "通过 SSH 管理服务器，用 SFTP 传输文件。",
+      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/sshairy.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing QR code shown on your computer.",
+          "NSFaceIDUsageDescription": "Unlock Sshairy with Face ID.",
+          "NSLocalNetworkUsageDescription": "Connect to SSH hosts and paired computers on your local network."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.4",
+          "buildVersion": "43",
+          "date": "2026-12-28",
+          "localizedDescription": "# Sshairy 0.5.4\r\n\r\n<!-- zh -->\r\n文件面板可以直接预览图片、Markdown 和大文件，也支持拖动移动文件。命令片段可以分组管理，目录书签可以取别名。\r\n\r\n## 文件预览与编辑\r\n\r\n- 在文件列表选中文件后按空格预览，再按一次关闭。支持图片、Markdown、超过 2 MiB 的文本，以及带颜色的日志（`96bb9e2`、`62f6a97`、`3130324`）。\r\n- Markdown 打开时先显示排版效果，点编辑进入源码（`d98bc9f`）。\r\n- 内置编辑器的上限从 512 KiB 提高到 2 MiB，桌面端编辑长文件时输入不再卡顿（`96bb9e2`、`62f6a97`）。\r\n- 在传输面板双击已下载的文件即可打开，图片和文本优先用内置窗口（`03c04b1`、`57de9e6`）。\r\n\r\n## 文件管理\r\n\r\n- 可以把文件拖到子文件夹、路径栏或目录树中移动（`c5bd2ed`）。\r\n- 拖动移动或复制前会先确认，可勾选「不再显示」，也可在设置中重新打开（`2af25d1`、`b085b4e`）。\r\n- 拖动表头分界可调整列宽，双击恢复默认",
+          "downloadURL": "https://github.com/Marchen-orz/Sshairy/releases/download/v0.5.4/sshairy-0.5.4-ios-unsigned.ipa",
+          "size": 25608472,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.5.1",
+          "buildVersion": "42",
+          "date": "2026-12-23",
+          "localizedDescription": "# Sshairy 0.5.1\r\n\r\n<!-- zh -->\r\n可以为主机设置到期时间，临近到期时收到提醒。SSH 认证失败后，可直接重新输入密码或换一种认证方式。\r\n\r\n## 主机到期\r\n\r\n- 主机表单新增到期时间，精确到秒，可手动输入或用日期选择器设置，默认无期限（`ffd387c`）。\r\n- 7 天内到期或已过期的主机，名称旁会显示剩余时间或「已过期」。列表上方汇总数量，点开可查看全部并进入编辑（`ffd387c`）。\r\n- 启动时如有这类主机，会自动打开到期列表（`ffd387c`）。\r\n\r\n## SSH 连接\r\n\r\n- 认证失败后会弹出窗口，可重新输入密码，或改用私钥、私钥加密码、SSH Agent，无需先去编辑主机（`62bed83`）。\r\n- 勾选「记住」后，新的密码和认证方式只在认证成功后保存（`62bed83`）。\r\n\r\n## 修复\r\n\r\n- 修复 Linux 上无法正常拖动窗口的问题（`84157f0`）。\r\n\r\n## 下载\r\n\r\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\r\n- macOS ",
+          "downloadURL": "https://github.com/Marchen-orz/Sshairy/releases/download/v0.5.1/sshairy-0.5.1-ios-unsigned.ipa",
+          "size": 25345707,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.5.0",
+          "buildVersion": "41",
+          "date": "2026-12-19",
+          "localizedDescription": "# Sshairy 0.5.0\n\n<!-- zh -->\n新增鸿蒙实验版，Sshairy 覆盖六个平台。AI 支持配置多家供应商，各项功能可以分别选用不同的模型。\n\n## HarmonyOS（实验）\n\n- 新增 HarmonyOS 5.0.5 及以上（API 17）移动端，与 Android、iOS 共用触控工作区和主机信任流程（`7f35729`）。\n- 接入系统扫码配对、文件选择、指纹或人脸解锁，切到后台时可申请一次限时延迟挂起（`a248580`）。\n- 发布页提供未签名 ARM64 HAP，需用自己的证书签名后安装。尚未完成真机验证（`d905b71`、`e69ad4c`）。\n\n## AI 供应商\n\n- 可添加、编辑和删除多家供应商，每家单独保存地址、协议、API Key 和模型参数。提供 OpenAI、Anthropic、DeepSeek、Ollama 预设，原有配置自动迁移（`13f10a5`、`8f3e2a7`）。\n- 默认 Airy、审批、行内任务和 AI 补全可以分别选用不同供应商的模型（`13f10a5`）。\n- 模型选择器左栏为供应商，右栏为可搜索的模型列表，窄窗",
+          "downloadURL": "https://github.com/Marchen-orz/Sshairy/releases/download/v0.5.0/sshairy-0.5.0-ios-unsigned.ipa",
+          "size": 25256964,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "subtitle": "通过 SSH 管理服务器，用 SFTP 传输文件。"
     }
   ],
   "news": []

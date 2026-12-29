@@ -532,5 +532,69 @@
       "iPhone",
       "iPad"
     ]
+  },
+  "marchen-orz/sshairy": {
+    "config": "b3e1a6c3bbec6a4f3b8971bae7919013d9b1838a288e52bbb8b82d6c9caad29b",
+    "bundleIdentifier": "dev.sshairy.sshairy",
+    "assets": {
+      "[959412332,\"2026-12-28T15:57:52Z\",25608472,\"sha256:1dbb740106d6dd690e75c3b79d610216ee0d54e9c45d147d9be4bba09a7c4eef\"]": {
+        "bundleIdentifier": "dev.sshairy.sshairy",
+        "version": "0.5.4",
+        "buildVersion": "43",
+        "name": "Sshairy",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing QR code shown on your computer.",
+          "NSFaceIDUsageDescription": "Unlock Sshairy with Face ID.",
+          "NSLocalNetworkUsageDescription": "Connect to SSH hosts and paired computers on your local network."
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
+      "[928173389,\"2026-12-23T13:23:54Z\",25345707,\"sha256:c662383819f2d0031d2356af2a61296a1045f1b8daed63c05eee88b2ceecb4b9\"]": {
+        "bundleIdentifier": "dev.sshairy.sshairy",
+        "version": "0.5.1",
+        "buildVersion": "42",
+        "name": "Sshairy",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing QR code shown on your computer.",
+          "NSFaceIDUsageDescription": "Unlock Sshairy with Face ID.",
+          "NSLocalNetworkUsageDescription": "Connect to SSH hosts and paired computers on your local network."
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
+      "[906800025,\"2026-12-19T16:44:08Z\",25256964,\"sha256:776e741b5348a3c0c2a0b65db4d0277d96c75b3cda11c55bf2d915c608d21a63\"]": {
+        "bundleIdentifier": "dev.sshairy.sshairy",
+        "version": "0.5.0",
+        "buildVersion": "41",
+        "name": "Sshairy",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing QR code shown on your computer.",
+          "NSFaceIDUsageDescription": "Unlock Sshairy with Face ID.",
+          "NSLocalNetworkUsageDescription": "Connect to SSH hosts and paired computers on your local network."
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      }
+    },
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
   }
 }
