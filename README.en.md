@@ -42,7 +42,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 
 | App | Latest version | Devices | Date (UTC) | Upstream |
 | --- | --- | --- | --- | --- |
-| uYouEnhanced | 21.49.5 | iPhone / iPad | 2026-12-16 | [Publisher source](https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/main/apps.json) |
+| YouTube | 21.49.5 | iPhone / iPad | 2026-12-16 | [Publisher source](https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/main/apps.json) |
 | iTorrent | 2.3.0 | iPhone / iPad | 2026-12-01 | [GitHub Releases](https://github.com/XITRIX/iTorrent/releases) |
 | PiliNara | 2.2.2 | iPhone / iPad | 2026-12-24 | [GitHub Releases](https://github.com/Starfallan/PiliNara/releases) |
 | GitVault | 3.7.1 | iPhone / iPad | 2026-11-28 | [GitHub Releases](https://github.com/yfgqh/gitvault/releases) |
@@ -57,7 +57,6 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 | 果多 | 2.3 | iPhone / iPad | 2026-12-27 | [Publisher source](https://dl.oneduo.app/source.json) |
 | 音多 | 2.3 | iPhone / iPad | 2026-12-18 | [Publisher source](https://dl.oneduo.app/source.json) |
 | Cloudn | 1.4.2 | iPhone / iPad | 2026-11-14 | [Publisher source](https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json) |
-| HGhubX | 3.10.0 | iPhone / iPad | 2026-12-26 | [Publisher source](https://raw.githubusercontent.com/zxsos/HGhubX/main/altstore.json) |
 
 <!-- APPS_TABLE_END -->
 

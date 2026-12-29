@@ -1,6 +1,6 @@
 {
   "arichornlover/uyouenhanced:com.google.ios.youtube": {
-    "config": "4e0f58f50cde797de2be3ee0c0a1711dca91ab0b821474a5414f8e4e9e030351",
+    "config": "3a18ad9a882ab8cc0e06f3f6924c41225801ecb0ce71cda2b85e871fc815920a",
     "bundleIdentifier": "com.google.ios.youtube",
     "assets": {},
     "devices": [
@@ -527,15 +527,6 @@
   "mengangs/cloudn:com.mengangs.Cloudn": {
     "config": "0ca3c993cd7d7390d135b62dd5fb1f1b78452f068260cabd9dbc5cb6e8a04265",
     "bundleIdentifier": "com.mengangs.Cloudn",
-    "assets": {},
-    "devices": [
-      "iPhone",
-      "iPad"
-    ]
-  },
-  "zxsos/hghubx:com.hghubx.app": {
-    "config": "8bd4801c22c80ea77f9bf7a78351dedca3cd881ac5587ad1e666c6f514b5809d",
-    "bundleIdentifier": "com.hghubx.app",
     "assets": {},
     "devices": [
       "iPhone",

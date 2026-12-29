@@ -5,6 +5,7 @@
     "bundleIdentifier": "com.google.ios.youtube",
     "devices": ["iPhone", "iPad"],
     "overrides": {
+      "name": "YouTube",
       "localizedDescription": "看 YouTube 视频，自动跳过赞助片段。",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/uyouenhanced-v2.png"
     }
@@ -135,16 +136,6 @@
     "overrides": {
       "localizedDescription": "网盘分享与短视频高速解析下载",
       "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/cloudn.png"
-    }
-  },
-  {
-    "repo": "zxsos/HGhubX",
-    "sourceURL": "https://raw.githubusercontent.com/zxsos/HGhubX/main/altstore.json",
-    "bundleIdentifier": "com.hghubx.app",
-    "devices": ["iPhone", "iPad"],
-    "overrides": {
-      "localizedDescription": "接入自备视频源，跨设备同步播放记录。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/hghubx.png"
     }
   }
 ]
