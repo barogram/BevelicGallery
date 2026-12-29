@@ -524,14 +524,6 @@
       "iPad"
     ]
   },
-  "81199000/oneduo:com.34306.forceDuo": {
-    "config": "527d964261327852fc1744d6c78193d608e8a854c6796eaa93e93de5b6ab455f",
-    "bundleIdentifier": "com.34306.forceDuo",
-    "assets": {},
-    "devices": [
-      "iPhone"
-    ]
-  },
   "mengangs/cloudn:com.mengangs.Cloudn": {
     "config": "0ca3c993cd7d7390d135b62dd5fb1f1b78452f068260cabd9dbc5cb6e8a04265",
     "bundleIdentifier": "com.mengangs.Cloudn",

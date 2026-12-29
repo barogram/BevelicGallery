@@ -564,24 +564,6 @@
       "subtitle": "聚合多平台音乐，播放歌曲和管理歌单。"
     },
     {
-      "name": "Force Duo",
-      "bundleIdentifier": "com.34306.forceDuo",
-      "developerName": "OneDuo",
-      "localizedDescription": "让旧版应用在 iPhone Duo 上全屏显示。",
-      "iconURL": "https://cdn.jsdelivr.net/gh/barogram/BevelicGallery@main/ipa/icons/forceduo.png",
-      "tintColor": "5E5CE6",
-      "versions": [
-        {
-          "version": "2.1",
-          "date": "2026-12-13",
-          "localizedDescription": "Force Duo 2.1\n\nfix when icloud drive is not exist -> fall back user's on iPhone storage\n\n安装包为未签名 IPA，需自行签名安装（自己的 Apple ID 或证书）。我们不提供、不出售证书。\n\n致谢：hotd0g（Simon Münch / lostfnm，GPL-3.0）、worse_query（Taj C / forcequit，GPL-3.0）、respring 技术（neonmodder123 / skadz108 / rooootdev；页面来自 GestaltX / Ketamine，GPL-3.0）、原作者 34306",
-          "downloadURL": "https://dl.oneduo.app/forceduo/v2.1/ForceDuo-2.1-unsigned.ipa",
-          "size": 534724
-        }
-      ],
-      "subtitle": "让旧版应用在 iPhone Duo 上全屏显示。"
-    },
-    {
       "name": "Cloudn",
       "bundleIdentifier": "com.mengangs.Cloudn",
       "developerName": "mengangs",
