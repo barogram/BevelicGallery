@@ -623,6 +623,15 @@
       },
       "versions": [
         {
+          "version": "0.6.0",
+          "buildVersion": "44",
+          "date": "2026-12-30",
+          "localizedDescription": "# Sshairy 0.6.0\r\n\r\n<!-- zh -->\r\n新增目录同步，可以对比并同步本机与服务器、或两台服务器上的文件夹。命令片段支持剪贴板、日期和时间变量，粘贴或运行前可以直接修改内容。\r\n\r\n## 目录同步\r\n\r\n- 在 SFTP 页面对比并同步两个文件夹，支持双向和单向，两侧可以是本机或任意服务器（`a72eb1c`）。\r\n- 双栏时，把指针停在分界线上会出现同步按钮；单栏时，按钮在工具栏的「更多」之前（`e3567bd`、`a27bb12`）。\r\n- 可按大小与时间或仅按大小对比，再逐项选择复制方向、跳过或删除。双向同步的冲突默认跳过，可统一选用一侧（`a72eb1c`、`08d525b`）。\r\n- 单向同步默认删除目标侧多出的文件，双向同步只删除你选中的项。删除无法恢复，开始前会显示数量并请你确认（`08d525b`）。\r\n- 可以排除文件夹和文件类型，默认排除 `.git`、`node_modules` 等。常用的同步目录可以收藏（`a72eb1c`）。\r\n\r\n## 命令片段\r\n\r\n- 片段中可以使用 `${{clipboard}}`、`${{date}}`、`${",
+          "downloadURL": "https://github.com/Marchen-orz/Sshairy/releases/download/v0.6.0/sshairy-0.6.0-ios-unsigned.ipa",
+          "size": 25708108,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.5.4",
           "buildVersion": "43",
           "date": "2026-12-28",
@@ -638,15 +647,6 @@
           "localizedDescription": "# Sshairy 0.5.1\r\n\r\n<!-- zh -->\r\n可以为主机设置到期时间，临近到期时收到提醒。SSH 认证失败后，可直接重新输入密码或换一种认证方式。\r\n\r\n## 主机到期\r\n\r\n- 主机表单新增到期时间，精确到秒，可手动输入或用日期选择器设置，默认无期限（`ffd387c`）。\r\n- 7 天内到期或已过期的主机，名称旁会显示剩余时间或「已过期」。列表上方汇总数量，点开可查看全部并进入编辑（`ffd387c`）。\r\n- 启动时如有这类主机，会自动打开到期列表（`ffd387c`）。\r\n\r\n## SSH 连接\r\n\r\n- 认证失败后会弹出窗口，可重新输入密码，或改用私钥、私钥加密码、SSH Agent，无需先去编辑主机（`62bed83`）。\r\n- 勾选「记住」后，新的密码和认证方式只在认证成功后保存（`62bed83`）。\r\n\r\n## 修复\r\n\r\n- 修复 Linux 上无法正常拖动窗口的问题（`84157f0`）。\r\n\r\n## 下载\r\n\r\n- Windows x64 与 ARM64 均提供安装版、无版本号的便携版 EXE，以及供应用内更新使用的 ZIP\r\n- macOS ",
           "downloadURL": "https://github.com/Marchen-orz/Sshairy/releases/download/v0.5.1/sshairy-0.5.1-ios-unsigned.ipa",
           "size": 25345707,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.5.0",
-          "buildVersion": "41",
-          "date": "2026-12-19",
-          "localizedDescription": "# Sshairy 0.5.0\n\n<!-- zh -->\n新增鸿蒙实验版，Sshairy 覆盖六个平台。AI 支持配置多家供应商，各项功能可以分别选用不同的模型。\n\n## HarmonyOS（实验）\n\n- 新增 HarmonyOS 5.0.5 及以上（API 17）移动端，与 Android、iOS 共用触控工作区和主机信任流程（`7f35729`）。\n- 接入系统扫码配对、文件选择、指纹或人脸解锁，切到后台时可申请一次限时延迟挂起（`a248580`）。\n- 发布页提供未签名 ARM64 HAP，需用自己的证书签名后安装。尚未完成真机验证（`d905b71`、`e69ad4c`）。\n\n## AI 供应商\n\n- 可添加、编辑和删除多家供应商，每家单独保存地址、协议、API Key 和模型参数。提供 OpenAI、Anthropic、DeepSeek、Ollama 预设，原有配置自动迁移（`13f10a5`、`8f3e2a7`）。\n- 默认 Airy、审批、行内任务和 AI 补全可以分别选用不同供应商的模型（`13f10a5`）。\n- 模型选择器左栏为供应商，右栏为可搜索的模型列表，窄窗",
-          "downloadURL": "https://github.com/Marchen-orz/Sshairy/releases/download/v0.5.0/sshairy-0.5.0-ios-unsigned.ipa",
-          "size": 25256964,
           "minOSVersion": "15.0"
         }
       ],
