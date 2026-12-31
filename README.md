@@ -53,9 +53,9 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 | PT Mate | 3.1.0 | iPhone / iPad | 2026-12-28 | [GitHub Releases](https://github.com/JustLookAtNow/pt_mate/releases) |
 | CFDeck | 0.1.4 | iPhone / iPad | 2026-12-26 | [GitHub Releases](https://github.com/barogram/CFDeck/releases) |
 | OmniVideo | 0.1.1 | iPhone | 2026-12-28 | [GitHub Releases](https://github.com/bevelic/OmniVideo/releases) |
-| 抖多 | 3.3.0 | iPhone / iPad | 2026-12-25 | [作者源](https://dl.oneduo.app/source.json) |
+| 抖多 | 3.4.0 | iPhone / iPad | 2026-12-31 | [作者源](https://dl.oneduo.app/source.json) |
 | 果多 | 2.4 | iPhone / iPad | 2026-12-31 | [作者源](https://dl.oneduo.app/source.json) |
-| 音多 | 2.3 | iPhone / iPad | 2026-12-18 | [作者源](https://dl.oneduo.app/source.json) |
+| 音多 | 2.4 | iPhone / iPad | 2027-01-01 | [作者源](https://dl.oneduo.app/source.json) |
 | Cloudn | 1.4.2 | iPhone / iPad | 2026-11-14 | [作者源](https://raw.githubusercontent.com/mengangs/Cloudn/main/altstore.json) |
 | Sshairy | 0.6.0 | iPhone / iPad | 2026-12-30 | [GitHub Releases](https://github.com/Marchen-orz/Sshairy/releases) |
 
