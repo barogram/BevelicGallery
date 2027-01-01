@@ -168,6 +168,33 @@
     "config": "ac75bb2ed29c454126ac4e4232b1a12c070da00f13399d040297bc2e801f9135",
     "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
     "assets": {
+      "[984511585,\"2027-01-01T15:46:57Z\",173999024,\"sha256:9af8ba6ad3b3bcc06518284bb79c77df89b0d682aca324f92ebeac24f665529e\"]": {
+        "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+        "version": "2.4.0",
+        "buildVersion": "1",
+        "name": "DSH Go",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
+          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
+          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
+          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
+          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
+          "NSMicrophoneUsageDescription": "Used for voice input.",
+          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
+          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
+          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[922941767,\"2026-12-22T17:28:16Z\",171934776,\"sha256:1c3834717ac9299a562147c14f83f97da1bf1a49625a00b03d01e5626eb6ad39\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
         "version": "2.3.0",
@@ -198,33 +225,6 @@
       "[911010069,\"2026-12-20T14:23:25Z\",171337977,\"sha256:c75006063a1f04003c186af1fde5b61d2846dad786d7e6b2328a2a5b0af29ce7\"]": {
         "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
         "version": "2.2.0",
-        "buildVersion": "1",
-        "name": "DSH Go",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSCalendarsUsageDescription": "Opens the calendar editor when you approve adding an event.",
-          "NSCameraUsageDescription": "Takes photos to send to DSH as attachments.",
-          "NSContactsUsageDescription": "Looks up or adds contacts when you approve a request from the on-device engine.",
-          "NSLocalNetworkUsageDescription": "Connects to DSH hosts you choose and, when enabled, this iPhone's local developer service for phone control.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "Only when you enable background location protection, uses location updates while an on-device task runs in the background. Coordinates are not stored or sent; this can increase battery use.",
-          "NSLocationWhenInUseUsageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates.",
-          "NSMicrophoneUsageDescription": "Used for voice input.",
-          "NSPhotoLibraryAddUsageDescription": "Saves generated images to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Picks images to send to DSH as attachments.",
-          "NSRemindersFullAccessUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
-          "NSRemindersUsageDescription": "Reads or changes reminders when you approve a request from the on-device engine.",
-          "NSSpeechRecognitionUsageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
-        },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[903801456,\"2026-12-19T01:00:45Z\",170557456,\"sha256:5b70810149dc8a365d4d726d5b58673a1a9fece3b95ffd5ec0da4639a9cd0375\"]": {
-        "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-        "version": "2.1.2",
         "buildVersion": "1",
         "name": "DSH Go",
         "minOSVersion": "15.0",
@@ -537,6 +537,24 @@
     "config": "b3e1a6c3bbec6a4f3b8971bae7919013d9b1838a288e52bbb8b82d6c9caad29b",
     "bundleIdentifier": "dev.sshairy.sshairy",
     "assets": {
+      "[983335725,\"2027-01-01T11:16:18Z\",25720918,\"sha256:9d2b91b78649b808001d4d42ffee6a2ff64ce74b1bc77b5d40c52de456a4304f\"]": {
+        "bundleIdentifier": "dev.sshairy.sshairy",
+        "version": "0.6.1",
+        "buildVersion": "45",
+        "name": "Sshairy",
+        "minOSVersion": "15.0",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the pairing QR code shown on your computer.",
+          "NSFaceIDUsageDescription": "Unlock Sshairy with Face ID.",
+          "NSLocalNetworkUsageDescription": "Connect to SSH hosts and paired computers on your local network."
+        },
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[970772591,\"2026-12-30T09:43:00Z\",25708108,\"sha256:6467790e0841b818ae5f0152fa386eb018acf31cb46518dbbeefb9557ad315c3\"]": {
         "bundleIdentifier": "dev.sshairy.sshairy",
         "version": "0.6.0",
@@ -559,24 +577,6 @@
         "bundleIdentifier": "dev.sshairy.sshairy",
         "version": "0.5.4",
         "buildVersion": "43",
-        "name": "Sshairy",
-        "minOSVersion": "15.0",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {
-          "NSCameraUsageDescription": "Scan the pairing QR code shown on your computer.",
-          "NSFaceIDUsageDescription": "Unlock Sshairy with Face ID.",
-          "NSLocalNetworkUsageDescription": "Connect to SSH hosts and paired computers on your local network."
-        },
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[928173389,\"2026-12-23T13:23:54Z\",25345707,\"sha256:c662383819f2d0031d2356af2a61296a1045f1b8daed63c05eee88b2ceecb4b9\"]": {
-        "bundleIdentifier": "dev.sshairy.sshairy",
-        "version": "0.5.1",
-        "buildVersion": "42",
         "name": "Sshairy",
         "minOSVersion": "15.0",
         "devices": [
