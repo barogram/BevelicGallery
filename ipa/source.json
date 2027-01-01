@@ -554,11 +554,11 @@
       "tintColor": "E8553D",
       "versions": [
         {
-          "version": "2.4",
+          "version": "2.5",
           "date": "2027-01-01",
-          "localizedDescription": "音多 2.4\n- 换新图标：玻璃锦鲤音符\n- 长按播放键的菜单新增「定时关闭」，到点音乐渐弱后停止；进睡眠模式会接着原来的时间走\n- 队列空着时点播放，直接放融合推荐\n- 专辑架翻到后面会提前续歌，推荐没有新歌时用推荐歌单、电台和榜单接上\n- 来电、语音输入等短暂打断结束后自动接着放；别的 App 正在出声时不抢\n- 修复没有声音却显示正在播放，恢复时从停下的位置接着放\n- 修复汽水登录的安全验证窗口被其它页面挤掉；短信验证码可以直接在 App 里填\n- 修复收藏、评论数字太长时叠在一起\n- 修复评论还在加载时先闪出「加载失败」\n- 调整安装包内的应用名称，修复 AltStore、SideStore 安装时注册失败；桌面上仍显示「音多」\n- 源码开源：https://github.com/81199000/YinDuo",
-          "downloadURL": "https://dl.oneduo.app/yinduo/v2.4/YinDuo-2.4-unsigned.ipa",
-          "size": 68924928
+          "localizedDescription": "音多 2.5\niPhone / Mac 换新图标（声波鱼）；右下胶囊第三键换成「更多」，气泡贴在按钮正上方带弹出动画；副标题只留音质音效和平台全名\n- 源码开源：https://github.com/81199000/YinDuo",
+          "downloadURL": "https://dl.oneduo.app/yinduo/v2.5/YinDuo-2.5-unsigned.ipa",
+          "size": 69647924
         }
       ],
       "subtitle": "聚合多平台音乐，播放歌曲和管理歌单。"
