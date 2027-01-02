@@ -259,6 +259,20 @@
     "config": "5cace2f985d664baca90f26cead10f438f654864ecd8c7108058b186a5f4553e",
     "bundleIdentifier": "com.yingshib.xg",
     "assets": {
+      "[987501403,\"2027-01-02T03:56:48Z\",56375478,\"sha256:dbadb6d9c4716857239f92f04f059c0dc378cf08785e559bbdb77c976f457d86\"]": {
+        "bundleIdentifier": "com.yingshib.xg",
+        "version": "2.0.7",
+        "buildVersion": "119",
+        "name": "GuoApp",
+        "minOSVersion": "15.5",
+        "devices": [
+          "iPhone",
+          "iPad"
+        ],
+        "privacy": {},
+        "entitlements": [],
+        "needsEntitlementsOverride": false
+      },
       "[820505545,\"2026-12-02T03:56:22Z\",49682434,\"sha256:01847b326afe3a51fc07436e7db231076c40de4f85cc594081e752a7e9ddf08b\"]": {
         "bundleIdentifier": "com.yingshib.xg",
         "version": "2.0.6",
@@ -277,20 +291,6 @@
         "bundleIdentifier": "com.yingshib.xg",
         "version": "2.0.5",
         "buildVersion": "117",
-        "name": "GuoApp",
-        "minOSVersion": "15.1",
-        "devices": [
-          "iPhone",
-          "iPad"
-        ],
-        "privacy": {},
-        "entitlements": [],
-        "needsEntitlementsOverride": false
-      },
-      "[798450761,\"2026-11-27T01:29:02Z\",34334761,\"sha256:7d540c92e8ae60998b88e127fc38eaead3fd1130892749d4e0a1f5edaa7140ef\"]": {
-        "bundleIdentifier": "com.yingshib.xg",
-        "version": "2.0.4",
-        "buildVersion": "116",
         "name": "GuoApp",
         "minOSVersion": "15.1",
         "devices": [

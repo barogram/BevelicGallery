@@ -47,7 +47,7 @@ sidestore://source?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fbarogram%2FBevelicG
 | PiliNara | 2.2.2 | iPhone / iPad | 2026-12-24 | [GitHub Releases](https://github.com/Starfallan/PiliNara/releases) |
 | GitVault | 3.7.1 | iPhone / iPad | 2026-11-28 | [GitHub Releases](https://github.com/yfgqh/gitvault/releases) |
 | DSH Go | 2.4.0 | iPhone / iPad | 2027-01-01 | [GitHub Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
-| 小果影视 | 2.0.6 | iPhone / iPad | 2026-12-02 | [GitHub Releases](https://github.com/Xanerix/guoapp/releases) |
+| 小果影视 | 2.0.7 | iPhone / iPad | 2027-01-02 | [GitHub Releases](https://github.com/Xanerix/guoapp/releases) |
 | Twitter | 12.53 | iPhone / iPad | 2026-12-17 | [Publisher source](https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/AltSource.json) |
 | PhotoCleaner | 1.2.0 | iPhone / iPad | 2026-12-21 | [GitHub Releases](https://github.com/bevelic/PhotoCleaner/releases) |
 | PT Mate | 3.1.0 | iPhone / iPad | 2026-12-28 | [GitHub Releases](https://github.com/JustLookAtNow/pt_mate/releases) |
